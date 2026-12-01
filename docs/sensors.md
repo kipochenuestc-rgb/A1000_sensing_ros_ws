@@ -1,0 +1,15 @@
+# 传感器与话题
+
+当前采集配置列出以下七个话题。表中的“必需”对应配置文件的 `required` 列表。[话题配置](../capture/config/topics.json)
+
+| 数据 | 话题 | ROS 消息类型 | 必需 |
+| --- | --- | --- | --- |
+| 四路雷达点云 | `/point_cloud_hasco_4lidars` | `sensor_msgs/msg/PointCloud2` | 是 |
+| 相机图像 | `/Data_Cam_Global` | `sensor_msgs/msg/Image` | 是 |
+| 惯性测量 | `/Data_IMU` | `sensor_msgs/msg/Imu` | 是 |
+| 里程计 | `/odom` | `nav_msgs/msg/Odometry` | 是 |
+| 静态坐标变换 | `/tf_static` | `tf2_msgs/msg/TFMessage` | 是 |
+| 动态坐标变换 | `/tf` | `tf2_msgs/msg/TFMessage` | 否 |
+| GNSS 定位 | `/gnss/fix_fixed` | `sensor_msgs/msg/NavSatFix` | 否 |
+
+在工作区根目录运行 `bash capture.sh nodes` 查看节点。需要核对发布端和录制端配置时，从[节点启动文件](../capture/launch/sensors.launch.py)查看节点参数，从[录制 QoS 配置](../capture/config/qos.yaml)查看话题订阅策略。
