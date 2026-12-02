@@ -17,4 +17,17 @@
 | `calibration/` | 标定文件 |
 | `ntrip_client/` | GNSS 差分数据客户端 |
 
-在域控的 `/userdata/hasco` 下运行 `bash capture.sh status` 可查看服务状态。入口脚本会加载 ROS 2 Humble 和本工作区的环境。
+## 基本使用
+
+进入项目根目录后执行：
+
+```bash
+bash capture.sh start          # 启动传感器
+bash capture.sh check          # 检查数据
+bash capture.sh record-start   # 开始录包
+bash capture.sh record-stop    # 停止录包
+bash capture.sh record-status  # 查看最近一次录制结果
+bash capture.sh stop           # 停止服务
+```
+
+传感器节点和数据话题使用 `/sensing` 前缀；`/tf`、`/tf_static` 和坐标系名称保持不变。

@@ -1,18 +1,18 @@
 {
   "topics": {
-    "/point_cloud_hasco_4lidars": "sensor_msgs/msg/PointCloud2",
-    "/Data_Cam_Global": "sensor_msgs/msg/Image",
-    "/odom": "nav_msgs/msg/Odometry",
+    "/sensing/point_cloud_hasco_4lidars": "sensor_msgs/msg/PointCloud2",
+    "/sensing/Data_Cam_Global": "sensor_msgs/msg/Image",
+    "/sensing/odom": "nav_msgs/msg/Odometry",
     "/tf": "tf2_msgs/msg/TFMessage",
     "/tf_static": "tf2_msgs/msg/TFMessage",
-    "/gnss/fix_fixed": "sensor_msgs/msg/NavSatFix",
-    "/Data_IMU": "sensor_msgs/msg/Imu"
+    "/sensing/gnss/fix_fixed": "sensor_msgs/msg/NavSatFix",
+    "/sensing/Data_IMU": "sensor_msgs/msg/Imu"
   },
   "required": [
-    "/point_cloud_hasco_4lidars",
-    "/Data_Cam_Global",
-    "/Data_IMU",
-    "/odom",
+    "/sensing/point_cloud_hasco_4lidars",
+    "/sensing/Data_Cam_Global",
+    "/sensing/Data_IMU",
+    "/sensing/odom",
     "/tf_static"
   ]
 }

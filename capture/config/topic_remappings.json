@@ -1,0 +1,23 @@
+{
+  "/point_cloud_hasco_4lidars": "/sensing/point_cloud_hasco_4lidars",
+  "/point_cloud_hasco1": "/sensing/point_cloud_hasco1",
+  "/point_cloud_hasco2": "/sensing/point_cloud_hasco2",
+  "/point_cloud_hasco3": "/sensing/point_cloud_hasco3",
+  "/point_cloud_hasco4": "/sensing/point_cloud_hasco4",
+  "/lidar_diagnostics_hasco": "/sensing/lidar_diagnostics_hasco",
+  "/Data_Cam_Global": "/sensing/Data_Cam_Global",
+  "/Data_Cam_Front": "/sensing/Data_Cam_Front",
+  "/Data_Cam_Rear": "/sensing/Data_Cam_Rear",
+  "/Data_Cam_Left": "/sensing/Data_Cam_Left",
+  "/Data_Cam_Right": "/sensing/Data_Cam_Right",
+  "/Data_Cam_FrontWide": "/sensing/Data_Cam_FrontWide",
+  "/Data_IMU": "/sensing/Data_IMU",
+  "/Data_GPS": "/sensing/Data_GPS",
+  "/Data_odom": "/sensing/Data_odom",
+  "/odom": "/sensing/odom",
+  "/gnss/nmea_gga": "/sensing/gnss/nmea_gga",
+  "/gnss/rtcm": "/sensing/gnss/rtcm",
+  "/gnss/receiver/rtcm_status": "/sensing/gnss/receiver/rtcm_status",
+  "/gnss/ntrip/status": "/sensing/gnss/ntrip/status",
+  "/gnss/fix_fixed": "/sensing/gnss/fix_fixed"
+}
