@@ -3,3 +3,5 @@
 capture/async_recorder/.runtime/
 capture/logs/
 capture/runtime/
+/capture/logs/
+catkin_ws/install
