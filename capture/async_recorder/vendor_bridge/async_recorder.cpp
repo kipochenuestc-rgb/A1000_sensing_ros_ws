@@ -63,7 +63,12 @@ class Recorder:public rclcpp::Node {
         else ++count.unmatched;
         if(reason=="backward"){error_="Source acquisition timestamp moved backwards";failed_=true;}
       },false); // This six-topic profile does not record raw IMU.
-    const std::array<std::string,2> grouped={"/point_cloud_hasco_4lidars","/Data_Cam_Global"};
+    const auto grouped=cfg.value("grouped_topics", std::vector<std::string>{"/point_cloud_hasco_4lidars","/Data_Cam_Global"});
+    if(grouped.size()!=2 || grouped[0]==grouped[1])throw std::runtime_error("Expected two distinct grouped topics");
+    for(const auto& name:grouped){
+      const bool present=std::any_of(cfg.at("topics").begin(),cfg.at("topics").end(),[&](const Json& t){return t.at("name")==name;});
+      if(!present)throw std::runtime_error("Grouped topic missing from recording: "+name);
+    }
     auto until=Steady::now()+std::chrono::seconds(2);
     // Discovery runs in DDS independently of this executor.
     while(!interrupted&&Steady::now()<until)std::this_thread::sleep_for(std::chrono::milliseconds(50));
@@ -108,7 +113,10 @@ class Recorder:public rclcpp::Node {
       if(state=="receiving"&&std::chrono::duration<double>(Steady::now()-begin_).count()>8.){
         const auto now=std::chrono::duration_cast<std::chrono::nanoseconds>(std::chrono::system_clock::now().time_since_epoch()).count();
         for(size_t index=0;index<names_.size();++index){
-          if(names_[index]=="/tf_static"||names_[index].rfind("/gnss/",0)==0)continue;
+          if(cfg_.contains("watchdog_topics")){
+            const auto& required=cfg_.at("watchdog_topics");
+            if(std::find(required.begin(),required.end(),names_[index])==required.end())continue;
+          }else if(names_[index]=="/tf_static"||names_[index].rfind("/gnss/",0)==0)continue;
           if(!counts_[index].last||now-counts_[index].last>3000000000LL){
             error_="Required source stopped publishing: "+names_[index];failed_=true;
           }
@@ -162,7 +170,7 @@ class Recorder:public rclcpp::Node {
     const auto stamp=std::chrono::duration_cast<std::chrono::nanoseconds>(std::chrono::system_clock::now().time_since_epoch()).count();
     if(c.received==1)c.first=stamp;
     c.last=stamp;
-    const bool raw_imu=names_[topic]=="/Data_IMU";
+    const bool raw_imu=names_[topic]==cfg_.value("raw_imu_topic",std::string("/Data_IMU"));
     int64_t acquisition=0;
     if(group_slots_[topic]>=0||raw_imu){
       const auto& data=m->get_rcl_serialized_message();int32_t seconds=0;uint32_t nanos=0;

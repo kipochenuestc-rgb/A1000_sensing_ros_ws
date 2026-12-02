@@ -73,7 +73,7 @@ ZStdWriter::~ZStdWriter()''')
     # Force our adapters even when a deployment preserved old source mtimes.
     # Compression libraries are immutable and checksum-verified above.
     for obj in (build/'CMakeFiles/async_recorder.dir').rglob('*.o'):obj.unlink()
-    subprocess.run(['cmake','--build',str(build),'--parallel','2'],check=True)
+    subprocess.run(['cmake','--build',str(build),'--parallel','1'],check=True)
     target=ROOT/'recorder/bin/async_recorder';target.parent.mkdir(parents=True,exist_ok=True)
     temp=target.with_suffix('.tmp');shutil.copy2(build/'async_recorder',temp);temp.replace(target)
     report={'implementation':'native_grouped_pair_v1','architecture':platform.machine(),

@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """从驱动接收原始 GGA，连接 NTRIP，将校验后的 RTCM3 帧交给原驱动写入接收机。"""
 
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "capture/src"))
+from topic_names import SENSING_NAMESPACE, topic as sensor_topic
+
 import argparse
 import base64
 from collections import Counter
@@ -8,7 +13,6 @@ import getpass
 import json
 import math
 import os
-from pathlib import Path
 import re
 import socket
 import threading
@@ -294,13 +298,13 @@ def run_ros(config):
     from sensor_msgs.msg import NavSatFix, NavSatStatus
     from std_msgs.msg import String, UInt8MultiArray
     rclpy.init()
-    node = rclpy.create_node("hasco_ntrip_client")
+    node = rclpy.create_node("hasco_ntrip_client", namespace=SENSING_NAMESPACE)
     latest = {"gga": None, "time": 0.0, "utc_progress": 0.0}
     lock = threading.Lock()
-    publisher = node.create_publisher(UInt8MultiArray, "/gnss/rtcm", 20)
-    status_publisher = node.create_publisher(String, "/gnss/ntrip/status", 10)
+    publisher = node.create_publisher(UInt8MultiArray, sensor_topic("/gnss/rtcm"), 20)
+    status_publisher = node.create_publisher(String, sensor_topic("/gnss/ntrip/status"), 10)
     # Volatile 不向新订阅者回送旧固定解；降级或停止输入时不发布。
-    fixed_publisher = node.create_publisher(NavSatFix, "/gnss/fix_fixed",
+    fixed_publisher = node.create_publisher(NavSatFix, sensor_topic("/gnss/fix_fixed"),
         QoSProfile(depth=1, durability=QoSDurabilityPolicy.VOLATILE))
     fixed_gate = FixedFixGate()
 
@@ -339,7 +343,7 @@ def run_ros(config):
         publisher.publish(message)
 
     stream = NtripStream(config, provider, publish)
-    subscription = node.create_subscription(String, "/gnss/nmea_gga", receive, qos_profile_sensor_data)
+    subscription = node.create_subscription(String, sensor_topic("/gnss/nmea_gga"), receive, qos_profile_sensor_data)
 
     def report():
         now = time.monotonic()

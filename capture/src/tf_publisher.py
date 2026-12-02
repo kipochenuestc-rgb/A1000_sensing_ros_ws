@@ -2,6 +2,7 @@
 Does not change, re-publish or filter odometry. Does not produce sensor data.
 """
 import json, time, math
+from topic_names import SENSING_NAMESPACE, topic
 from collections import deque
 from pathlib import Path
 import rclpy
@@ -14,13 +15,13 @@ from tf2_ros import StaticTransformBroadcaster, TransformBroadcaster
 
 class RigTF(Node):
     def __init__(self):
-        super().__init__('hasco_native_tf')
+        super().__init__('hasco_native_tf', namespace=SENSING_NAMESPACE)
         self.dynamic = TransformBroadcaster(self)
         self.static = StaticTransformBroadcaster(self)
         self.external_seen = -float('inf')
         self.sent_keys = deque(maxlen=256)
         self.create_subscription(TFMessage, '/tf', self.see_tf, qos_profile_sensor_data)
-        self.create_subscription(Odometry, '/odom', self.odom, qos_profile_sensor_data)
+        self.create_subscription(Odometry, topic('/odom'), self.odom, qos_profile_sensor_data)
         rows = json.loads((Path(__file__).resolve().parents[2]/'calibration/static_tf.json').read_text())
         rows.append(dict(parent='perception_ground', child='hasco_lidar', translation=[0,0,0], quaternion=[0,0,0,1]))
         transforms = []

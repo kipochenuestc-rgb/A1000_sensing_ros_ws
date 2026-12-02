@@ -1,1 +1,5 @@
 /ntrip_client/private/
+**/__pycache__/
+capture/async_recorder/.runtime/
+capture/logs/
+capture/runtime/

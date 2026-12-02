@@ -1,14 +1,14 @@
-/point_cloud_hasco_4lidars:
+/sensing/point_cloud_hasco_4lidars:
   reliability: best_effort
   durability: volatile
   history: keep_last
   depth: 100
-/Data_Cam_Global:
+/sensing/Data_Cam_Global:
   reliability: best_effort
   durability: volatile
   history: keep_last
   depth: 100
-/odom:
+/sensing/odom:
   reliability: best_effort
   durability: volatile
   history: keep_last
@@ -23,12 +23,12 @@
   durability: transient_local
   history: keep_last
   depth: 100
-/gnss/fix_fixed:
+/sensing/gnss/fix_fixed:
   reliability: best_effort
   durability: volatile
   history: keep_last
   depth: 100
-/Data_IMU:
+/sensing/Data_IMU:
   reliability: best_effort
   durability: volatile
   history: keep_last

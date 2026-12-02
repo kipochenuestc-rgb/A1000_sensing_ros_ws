@@ -9,6 +9,7 @@ import sys
 import time
 from pathlib import Path
 import yaml
+from topic_names import topic
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = ROOT / 'capture'
@@ -77,6 +78,9 @@ def prepare(session, names, qos):
     if len(names) != len(set(names)):
         raise ValueError('Duplicate recording topics')
     config = {'bag_uri': str(session / 'bag'), 'stats_file': str(session / 'receiver_stats.json'), 'storage_config_uri': str(session / 'mcap_storage.yaml'), 'split_bytes': 1024 ** 3, 'queue_bytes': 1024 * 1024 ** 2, 'executor_threads': 2, 'group_interval_ns': 153846154, 'topics': [{'name': name, 'type': topic_type(name), 'qos': qos.get(name, {'history': 'keep_last', 'depth': 200, 'reliability': 'best_effort', 'durability': 'volatile'})} for name in names]}
+    config['grouped_topics'] = [topic('/point_cloud_hasco_4lidars'), topic('/Data_Cam_Global')]
+    config['raw_imu_topic'] = topic('/Data_IMU')
+    config['watchdog_topics'] = [t for t in REQUIRED_TOPICS if t not in ('/tf', '/tf_static')]
     (session / 'recorder_config.json').write_text(json.dumps(config, indent=2) + '\n')
     return config
 
