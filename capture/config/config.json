@@ -1,0 +1,8 @@
+{
+  "record_root": "/mnt/media/sda1/hasco_bag",
+  "storage_uuid": "500E5FD30E5FB0A8",
+  "minimum_free_gib": 5,
+  "max_bag_size_bytes": 1073741824,
+  "cache_size_bytes": 1073741824,
+  "frame_group_hz": 6.5
+}

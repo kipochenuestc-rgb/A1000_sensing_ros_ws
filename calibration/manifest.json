@@ -1,0 +1,38 @@
+{
+  "schema": "hasco_calibration_files_v1",
+  "reference_camera": 1,
+  "reference_frame": "calib_cam1_optical",
+  "translation_unit": "m",
+  "legacy_to_current_camera_id": {
+    "0": 1,
+    "1": 2,
+    "2": 0,
+    "3": 3
+  },
+  "camera_ids_match_lidar_ids": true,
+  "tf_static_count": 12,
+  "tf_roots": [
+    "rear_axle"
+  ],
+  "tf_to_calibration_max_error": 2.9552415070632776e-08,
+  "copies_are_byte_identical": true,
+  "runtime_note": "Parameter files only. The original data_cam driver does not load K/D or mounting transforms. No TF publisher is started. Dynamic odom TF must come from live odometry.",
+  "files": {
+    "camera_intrinsics.json": {
+      "source": "/userdata/hasco_raw_capture/config/aprilgrid_session.json",
+      "sha256": "83e6f679e2c6c9d47ebb5e0eb47d310d906be3d6dab888ec35713d7183cebb66"
+    },
+    "camera_lidar_extrinsics.json": {
+      "source": "/userdata/hasco_raw_capture/results/rig_camera1_reference_with_lidars.json",
+      "sha256": "e63a1df8d8e524db2112d9aa07a00fa3caa3879fcda96f54a6f81760829225be"
+    },
+    "static_tf.json": {
+      "source": "/userdata/hasco_raw_capture/config/static_tf.json",
+      "sha256": "d19e90413c89e7793818c247cd8e9bbd2246eb6b4f610e013393b11ed91de188"
+    },
+    "camera_lidar_mapping.json": {
+      "source": "/userdata/hasco_raw_capture/config/camera_lidar_mapping.json",
+      "sha256": "899e47069314e869634a52bd21321e1576fbab8e82bbf08557f1d130bbf92c54"
+    }
+  }
+}

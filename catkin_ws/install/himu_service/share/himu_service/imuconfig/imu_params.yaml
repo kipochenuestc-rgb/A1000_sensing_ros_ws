@@ -1,0 +1,58 @@
+/himu_service:
+  ros__parameters:
+    gps_fps: 20
+    imu_name: /Data_IMU
+    gps_name: /Data_GPS
+    debug_type: 0
+    debug_dump_path: /userdata/imu_log
+
+    acc_noise: 0.0045
+    gyro_noise: 0.001
+    acc_bias_noise: 0.0006
+    gyro_bias_noise: 0.00004
+    mode: "online"
+    data_folder: "/home/pengjili/Documents/test/DR3_plus/imu验证/14_brainnode_data_20250306_153808/brainnode_data_20250306_153808/output/hasco"
+    debug_folder: "/Documents/"
+    imu_topic: "Data_IMU"
+    wheel_topic: "/Chassis_Can_Data"
+    odom_topic: "/Data_odom"
+    imu_type: 2
+
+    odom_pub_freq: 50     # unit: hz
+
+    # earth
+    earth_rotation_speed: 7.2921151467e-05  # rad/s
+
+    # kalman prediction process std
+    position_error_prior_std: 1.0e-5
+    velocity_error_prior_std: 1.0e-5
+    rotation_error_prior_std: 1.0e-5
+
+    # kalman measurement process std (uint: m)
+    gps_position_x_std: 5.0
+    gps_position_y_std: 5.0
+    gps_position_z_std: 8.0
+
+    wheel_distance: 0.548
+
+    # only use prediction, equivalent to only using IMU to integration
+    only_prediction: false
+
+    # use earth model
+    use_earth_model: false
+
+    enable_vis: true
+    extrinT_Imu2Body: [0.0, 0.0, 0.0]
+    
+    chassis_type : "CR3_MCU"  # DR3, DR5, CR3, DR5_V (换了自己vcu) , CR3_MCU
+    can_interface: "can0"
+    dbc_file_path: "/dbc/VCU_COM.dbc"  # /dbc/DR3.dbc , /dbc/DR5.dbc , /dbc/CR3.dbc
+    package_name: "himu_service"
+    wheel_radius : 0.1357 # 车轮半径, DR5:0.1357 , CR3:0.165
+    send_ip      : "192.168.225.100"
+    recv_ip      : "192.168.225.2"
+    port         : 9092
+    is_print_log : false
+    tell_time_out: 90
+   
+

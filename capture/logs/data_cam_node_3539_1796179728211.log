@@ -1,0 +1,825 @@
+[INFO] [1796179728.488140035] [data_cam]: Node initializing...
+[INFO] [1796179728.493447805] [data_cam]: Publish frequency: 20 Hz
+[INFO] [1796179728.493714880] [data_cam]: Total cameras : 5
+[INFO] [1796179728.493784061] [data_cam]: - camera_0
+[INFO] [1796179728.493864731] [data_cam]:   Enabled: true
+[INFO] [1796179728.494157815] [data_cam]:   topic: Data_Cam_Front
+[INFO] [1796179728.494207910] [data_cam]:   id: 5
+[INFO] [1796179728.494242362] [data_cam]:   type: 2
+[INFO] [1796179728.494286491] [data_cam]:   view_id: 2
+[INFO] [1796179728.494319838] [data_cam]:   FPS: 10
+[INFO] [1796179728.494352075] [data_cam]:   scale: 0.416667
+[INFO] [1796179728.494401933] [data_cam]:   crop: x0 0, y0 0, w 0, h 0
+[INFO] [1796179728.494504138] [data_cam]: - camera_1
+[INFO] [1796179728.494585251] [data_cam]:   Enabled: true
+[INFO] [1796179728.494873322] [data_cam]:   topic: Data_Cam_Rear
+[INFO] [1796179728.494916873] [data_cam]:   id: 7
+[INFO] [1796179728.494950346] [data_cam]:   type: 2
+[INFO] [1796179728.494991743] [data_cam]:   view_id: 2
+[INFO] [1796179728.495024820] [data_cam]:   FPS: 10
+[INFO] [1796179728.495056029] [data_cam]:   scale: 0.416667
+[INFO] [1796179728.495103265] [data_cam]:   crop: x0 0, y0 0, w 0, h 0
+[INFO] [1796179728.495174234] [data_cam]: - camera_2
+[INFO] [1796179728.495246248] [data_cam]:   Enabled: true
+[INFO] [1796179728.495538369] [data_cam]:   topic: Data_Cam_Left
+[INFO] [1796179728.495582196] [data_cam]:   id: 4
+[INFO] [1796179728.495615359] [data_cam]:   type: 2
+[INFO] [1796179728.495647630] [data_cam]:   view_id: 2
+[INFO] [1796179728.495678931] [data_cam]:   FPS: 10
+[INFO] [1796179728.495710832] [data_cam]:   scale: 0.416667
+[INFO] [1796179728.495757524] [data_cam]:   crop: x0 0, y0 0, w 0, h 0
+[INFO] [1796179728.495827034] [data_cam]: - camera_3
+[INFO] [1796179728.495898369] [data_cam]:   Enabled: true
+[INFO] [1796179728.496244575] [data_cam]:   topic: Data_Cam_Right
+[INFO] [1796179728.496292452] [data_cam]:   id: 6
+[INFO] [1796179728.496326304] [data_cam]:   type: 2
+[INFO] [1796179728.496357910] [data_cam]:   view_id: 2
+[INFO] [1796179728.496389494] [data_cam]:   FPS: 10
+[INFO] [1796179728.496421171] [data_cam]:   scale: 0.416667
+[INFO] [1796179728.496471213] [data_cam]:   crop: x0 0, y0 0, w 0, h 0
+[INFO] [1796179728.496533542] [data_cam]: - camera_4
+[INFO] [1796179728.497518555] [data_cam]:   Enabled: false
+[INFO] [1796179728.497577087] [data_cam]: CAM[5] opening...
+[INFO] [1796179728.497945807] [data_cam]: CAM[5] - opened
+[INFO] [1796179728.498124209] [data_cam]: CAM[5] Checking video format...
+[INFO] [1796179728.498299869] [data_cam]: CAM[5]   VIEW[0] type: 1, width 800, height 600, matched: no
+[INFO] [1796179728.498363957] [data_cam]: CAM[5]   VIEW[1] type: 2, width 1920, height 1536, matched: yes
+[INFO] [1796179728.498420972] [data_cam]: CAM[5]   VIEW[2] type: 4, width 0, height 0, matched: no
+[INFO] [1796179728.498460861] [data_cam]: CAM[5] video initializing...
+[INFO] [1796179728.502886765] [data_cam]: CAM[5] - initialized
+[INFO] [1796179728.503145716] [data_cam]: CAM[5] getting view buf...
+[INFO] [1796179728.503208205] [data_cam]: CAM[5]   camera_buff_fds[0] = 30
+[INFO] [1796179728.503247414] [data_cam]: CAM[5]   camera_buff_fds[1] = 31
+[INFO] [1796179728.503282654] [data_cam]: CAM[5]   camera_buff_fds[2] = 32
+[INFO] [1796179728.503317490] [data_cam]: CAM[5]   camera_buff_fds[3] = 33
+[INFO] [1796179728.503352527] [data_cam]: CAM[5] hwcv scaler initializing...
+[INFO] [1796179728.503834735] [data_cam]: CAM[5]   model: 0
+[INFO] [1796179728.503904485] [data_cam]: CAM[5]   height: 1536 -> 640
+[INFO] [1796179728.503941648] [data_cam]: CAM[5]   width: 1920 -> 800
+[INFO] [1796179728.503977143] [data_cam]: CAM[5]   format: 4 -> 4
+[INFO] [1796179728.504010112] [data_cam]: CAM[5] - initialized
+[INFO] [1796179728.506567512] [data_cam]: CAM[5] ISP initializing...
+[INFO] [1796179728.508219445] [data_cam]: CAM[5] - initialized
+[INFO] [1796179728.508337767] [data_cam]: CAM[5] hwcv buffer allocating...
+[INFO] [1796179728.508956916] [data_cam]: CAM[5] - allocated
+[INFO] [1796179728.587734432] [data_cam]: zhl CAM[5] - raw_publisher_ 1
+[INFO] [1796179728.588237471] [data_cam]: CAM[5] start streaming with buffer size: 768000
+[INFO] [1796179728.588663627] [data_cam]: CAM[7] opening...
+[INFO] [1796179728.588666205] [data_cam]: CAM[5] - pulling frames in background...
+[INFO] [1796179728.589120509] [data_cam]: CAM[7] - opened
+[INFO] [1796179728.589176598] [data_cam]: CAM[7] Checking video format...
+[INFO] [1796179728.594162897] [data_cam]: CAM[7]   VIEW[0] type: 1, width 800, height 600, matched: no
+[INFO] [1796179728.594422688] [data_cam]: CAM[7]   VIEW[1] type: 2, width 1920, height 1536, matched: yes
+[INFO] [1796179728.594513549] [data_cam]: CAM[7]   VIEW[2] type: 4, width 0, height 0, matched: no
+[INFO] [1796179728.594572275] [data_cam]: CAM[7] video initializing...
+[INFO] [1796179728.599197918] [data_cam]: CAM[7] - initialized
+[INFO] [1796179728.599414000] [data_cam]: CAM[7] getting view buf...
+[INFO] [1796179728.599469215] [data_cam]: CAM[7]   camera_buff_fds[0] = 36
+[INFO] [1796179728.599510180] [data_cam]: CAM[7]   camera_buff_fds[1] = 37
+[INFO] [1796179728.599550479] [data_cam]: CAM[7]   camera_buff_fds[2] = 38
+[INFO] [1796179728.599585774] [data_cam]: CAM[7]   camera_buff_fds[3] = 39
+[INFO] [1796179728.599627435] [data_cam]: CAM[7] hwcv scaler initializing...
+[INFO] [1796179728.600070579] [data_cam]: CAM[7]   model: 0
+[INFO] [1796179728.600183569] [data_cam]: CAM[7]   height: 1536 -> 640
+[INFO] [1796179728.600224353] [data_cam]: CAM[7]   width: 1920 -> 800
+[INFO] [1796179728.600260352] [data_cam]: CAM[7]   format: 4 -> 4
+[INFO] [1796179728.600294758] [data_cam]: CAM[7] - initialized
+[INFO] [1796179728.603370021] [data_cam]: CAM[7] ISP initializing...
+[INFO] [1796179728.604844196] [data_cam]: CAM[7] - initialized
+[INFO] [1796179728.604968352] [data_cam]: CAM[7] hwcv buffer allocating...
+[INFO] [1796179728.605697977] [data_cam]: CAM[7] - allocated
+[INFO] [1796179728.607999643] [data_cam]: zhl CAM[7] - raw_publisher_ 1
+[INFO] [1796179728.608121661] [data_cam]: CAM[7] start streaming with buffer size: 768000
+[INFO] [1796179728.608396911] [data_cam]: CAM[4] opening...
+[INFO] [1796179728.608416649] [data_cam]: CAM[7] - pulling frames in background...
+[INFO] [1796179728.608706782] [data_cam]: CAM[4] - opened
+[INFO] [1796179728.608759738] [data_cam]: CAM[4] Checking video format...
+[INFO] [1796179728.608820129] [data_cam]: CAM[4]   VIEW[0] type: 1, width 800, height 600, matched: no
+[INFO] [1796179728.608872913] [data_cam]: CAM[4]   VIEW[1] type: 2, width 1920, height 1536, matched: yes
+[INFO] [1796179728.608917036] [data_cam]: CAM[4]   VIEW[2] type: 4, width 0, height 0, matched: no
+[INFO] [1796179728.608965494] [data_cam]: CAM[4] video initializing...
+[INFO] [1796179728.612836504] [data_cam]: CAM[4] - initialized
+[INFO] [1796179728.612994170] [data_cam]: CAM[4] getting view buf...
+[INFO] [1796179728.613078705] [data_cam]: CAM[4]   camera_buff_fds[0] = 42
+[INFO] [1796179728.613122784] [data_cam]: CAM[4]   camera_buff_fds[1] = 43
+[INFO] [1796179728.613160289] [data_cam]: CAM[4]   camera_buff_fds[2] = 44
+[INFO] [1796179728.613196125] [data_cam]: CAM[4]   camera_buff_fds[3] = 45
+[INFO] [1796179728.613232470] [data_cam]: CAM[4] hwcv scaler initializing...
+[INFO] [1796179728.613570897] [data_cam]: CAM[4]   model: 0
+[INFO] [1796179728.613642371] [data_cam]: CAM[4]   height: 1536 -> 640
+[INFO] [1796179728.613680453] [data_cam]: CAM[4]   width: 1920 -> 800
+[INFO] [1796179728.613717035] [data_cam]: CAM[4]   format: 4 -> 4
+[INFO] [1796179728.613752001] [data_cam]: CAM[4] - initialized
+[INFO] [1796179728.615999775] [data_cam]: CAM[4] ISP initializing...
+[INFO] [1796179728.617434277] [data_cam]: CAM[4] - initialized
+[INFO] [1796179728.617525978] [data_cam]: CAM[4] hwcv buffer allocating...
+[INFO] [1796179728.618138372] [data_cam]: CAM[4] - allocated
+[INFO] [1796179728.619948385] [data_cam]: zhl CAM[4] - raw_publisher_ 1
+[INFO] [1796179728.620032116] [data_cam]: CAM[4] start streaming with buffer size: 768000
+[INFO] [1796179728.620307123] [data_cam]: CAM[6] opening...
+[INFO] [1796179728.620325738] [data_cam]: CAM[4] - pulling frames in background...
+[INFO] [1796179728.620620656] [data_cam]: CAM[6] - opened
+[INFO] [1796179728.620670738] [data_cam]: CAM[6] Checking video format...
+[INFO] [1796179728.620730559] [data_cam]: CAM[6]   VIEW[0] type: 1, width 800, height 600, matched: no
+[INFO] [1796179728.620810371] [data_cam]: CAM[6]   VIEW[1] type: 2, width 1920, height 1536, matched: yes
+[INFO] [1796179728.620857291] [data_cam]: CAM[6]   VIEW[2] type: 4, width 0, height 0, matched: no
+[INFO] [1796179728.620897903] [data_cam]: CAM[6] video initializing...
+[INFO] [1796179728.624944954] [data_cam]: CAM[6] - initialized
+[INFO] [1796179728.625089965] [data_cam]: CAM[6] getting view buf...
+[INFO] [1796179728.625136066] [data_cam]: CAM[6]   camera_buff_fds[0] = 48
+[INFO] [1796179728.625200607] [data_cam]: CAM[6]   camera_buff_fds[1] = 49
+[INFO] [1796179728.625240293] [data_cam]: CAM[6]   camera_buff_fds[2] = 50
+[INFO] [1796179728.625275994] [data_cam]: CAM[6]   camera_buff_fds[3] = 51
+[INFO] [1796179728.625312391] [data_cam]: CAM[6] hwcv scaler initializing...
+[INFO] [1796179728.625736538] [data_cam]: CAM[6]   model: 0
+[INFO] [1796179728.625814959] [data_cam]: CAM[6]   height: 1536 -> 640
+[INFO] [1796179728.625853854] [data_cam]: CAM[6]   width: 1920 -> 800
+[INFO] [1796179728.625889835] [data_cam]: CAM[6]   format: 4 -> 4
+[INFO] [1796179728.625924737] [data_cam]: CAM[6] - initialized
+[INFO] [1796179728.628291332] [data_cam]: CAM[6] ISP initializing...
+[INFO] [1796179728.629592231] [data_cam]: CAM[6] - initialized
+[INFO] [1796179728.629687055] [data_cam]: CAM[6] hwcv buffer allocating...
+[INFO] [1796179728.630595626] [data_cam]: CAM[6] - allocated
+[INFO] [1796179728.632677654] [data_cam]: zhl CAM[6] - raw_publisher_ 1
+[INFO] [1796179728.632774241] [data_cam]: CAM[6] start streaming with buffer size: 768000
+[INFO] [1796179728.633043294] [data_cam]: All cameras initialized
+[INFO] [1796179728.633072780] [data_cam]: CAM[6] - pulling frames in background...
+[INFO] [1796179728.633147469] [data_cam]: Global image mode: true, width: 1600, height: 1280
+[INFO] [1796179728.639653746] [data_cam]: Node Ready
+[ERROR] [1796179728.690678076] [data_cam]: CAM[7] get timestamp failed. Is this cam running?
+[ERROR] [1796179728.690880370] [data_cam]: CAM[4] get timestamp failed. Is this cam running?
+[ERROR] [1796179728.690922634] [data_cam]: CAM[6] get timestamp failed. Is this cam running?
+[INFO] [1796179728.690960954] [data_cam]: Should Skip: -0.002873
+[INFO] [1796179738.644957510] [data_cam]: published msgs: 100, FPS: 10.101097
+[INFO] [1796179738.689693522] [data_cam]: Should Skip: 0.097345
+[INFO] [1796179743.689616583] [data_cam]: Should Skip: 0.097300
+[INFO] [1796179748.644853546] [data_cam]: published msgs: 200, FPS: 10.000086
+[INFO] [1796179748.689639163] [data_cam]: Should Skip: 0.097344
+[INFO] [1796179753.689620566] [data_cam]: Should Skip: 0.097345
+[INFO] [1796179758.644766964] [data_cam]: published msgs: 300, FPS: 10.000082
+[INFO] [1796179758.689558309] [data_cam]: Should Skip: 0.097296
+[INFO] [1796179763.689527892] [data_cam]: Should Skip: 0.097350
+[INFO] [1796179768.644744799] [data_cam]: published msgs: 400, FPS: 10.000084
+[INFO] [1796179773.689440021] [data_cam]: Should Skip: -0.002175
+[INFO] [1796179778.647666071] [data_cam]: published msgs: 500, FPS: 10.000084
+[INFO] [1796179778.689409892] [data_cam]: Should Skip: 0.097370
+[INFO] [1796179783.689478159] [data_cam]: Should Skip: 0.097341
+[INFO] [1796179788.644457462] [data_cam]: published msgs: 600, FPS: 10.000080
+[INFO] [1796179788.689372317] [data_cam]: Should Skip: 0.097340
+[INFO] [1796179793.689297792] [data_cam]: Should Skip: 0.097344
+[INFO] [1796179798.644436454] [data_cam]: published msgs: 700, FPS: 10.000082
+[INFO] [1796179798.689284143] [data_cam]: Should Skip: 0.097341
+[INFO] [1796179803.689140945] [data_cam]: Should Skip: 0.097373
+[INFO] [1796179808.644329431] [data_cam]: published msgs: 800, FPS: 10.000084
+[INFO] [1796179808.689128227] [data_cam]: Should Skip: 0.097348
+[INFO] [1796179813.689130962] [data_cam]: Should Skip: 0.097343
+[INFO] [1796179818.644270182] [data_cam]: published msgs: 900, FPS: 10.000020
+[INFO] [1796179823.689045188] [data_cam]: Should Skip: 0.097408
+[INFO] [1796179828.644249259] [data_cam]: published msgs: 1000, FPS: 10.000081
+[INFO] [1796179828.689026807] [data_cam]: Should Skip: 0.097418
+[INFO] [1796179833.688976797] [data_cam]: Should Skip: 0.097346
+[INFO] [1796179838.644108760] [data_cam]: published msgs: 1100, FPS: 10.000079
+[INFO] [1796179838.688919005] [data_cam]: Should Skip: 0.097301
+[INFO] [1796179843.688842925] [data_cam]: Should Skip: -0.002113
+[INFO] [1796179848.643970697] [data_cam]: published msgs: 1200, FPS: 10.000079
+[INFO] [1796179848.688864661] [data_cam]: Should Skip: 0.097344
+[INFO] [1796179853.688931301] [data_cam]: Should Skip: 0.097341
+[INFO] [1796179858.643905675] [data_cam]: published msgs: 1300, FPS: 10.000079
+[INFO] [1796179858.688755633] [data_cam]: Should Skip: 0.097406
+[INFO] [1796179863.688726053] [data_cam]: Should Skip: 0.097295
+[INFO] [1796179868.643881262] [data_cam]: published msgs: 1400, FPS: 10.000079
+[INFO] [1796179868.688605865] [data_cam]: Should Skip: -0.002114
+[INFO] [1796179873.688575633] [data_cam]: Should Skip: -0.002114
+[INFO] [1796179878.643874007] [data_cam]: published msgs: 1500, FPS: 10.000077
+[INFO] [1796179878.688759685] [data_cam]: Should Skip: 0.097343
+[INFO] [1796179883.688554153] [data_cam]: Should Skip: 0.097343
+[INFO] [1796179888.643637624] [data_cam]: published msgs: 1600, FPS: 10.000079
+[INFO] [1796179893.688453782] [data_cam]: Should Skip: 0.097296
+[INFO] [1796179898.643552386] [data_cam]: published msgs: 1700, FPS: 10.000077
+[INFO] [1796179898.688606559] [data_cam]: Should Skip: 0.097346
+[INFO] [1796179903.688425496] [data_cam]: Should Skip: 0.097299
+[INFO] [1796179908.643458004] [data_cam]: published msgs: 1800, FPS: 10.000076
+[INFO] [1796179908.688287356] [data_cam]: Should Skip: 0.097343
+[INFO] [1796179913.688335257] [data_cam]: Should Skip: 0.097299
+[INFO] [1796179918.643544930] [data_cam]: published msgs: 1900, FPS: 10.000077
+[INFO] [1796179918.688265903] [data_cam]: Should Skip: 0.097355
+[INFO] [1796179923.688197329] [data_cam]: Should Skip: 0.097297
+[INFO] [1796179928.643428507] [data_cam]: published msgs: 2000, FPS: 10.000076
+[INFO] [1796179928.688317361] [data_cam]: Should Skip: 0.097348
+[INFO] [1796179938.643290336] [data_cam]: published msgs: 2100, FPS: 10.000074
+[INFO] [1796179938.688162734] [data_cam]: Should Skip: 0.097296
+[INFO] [1796179943.688048887] [data_cam]: Should Skip: 0.097344
+[INFO] [1796179948.643231948] [data_cam]: published msgs: 2200, FPS: 10.000076
+[INFO] [1796179948.688001216] [data_cam]: Should Skip: -0.002113
+[INFO] [1796179958.643146541] [data_cam]: published msgs: 2300, FPS: 10.000074
+[INFO] [1796179958.687979411] [data_cam]: Should Skip: 0.097344
+[INFO] [1796179963.687966285] [data_cam]: Should Skip: 0.097298
+[INFO] [1796179968.643638365] [data_cam]: published msgs: 2400, FPS: 10.000074
+[INFO] [1796179968.688091502] [data_cam]: Should Skip: -0.002049
+[INFO] [1796179973.687838547] [data_cam]: Should Skip: 0.097346
+[INFO] [1796179978.642969178] [data_cam]: published msgs: 2500, FPS: 10.000074
+[INFO] [1796179978.687808923] [data_cam]: Should Skip: 0.097299
+[INFO] [1796179988.642948199] [data_cam]: published msgs: 2600, FPS: 10.000075
+[INFO] [1796179988.687821317] [data_cam]: Should Skip: 0.097296
+[INFO] [1796179993.687742794] [data_cam]: Should Skip: 0.097304
+[INFO] [1796179998.642896338] [data_cam]: published msgs: 2700, FPS: 10.000071
+[INFO] [1796179998.687703028] [data_cam]: Should Skip: -0.002107
+[INFO] [1796180003.687718630] [data_cam]: Should Skip: 0.097298
+[INFO] [1796180008.642795267] [data_cam]: published msgs: 2800, FPS: 10.000074
+[INFO] [1796180008.687637349] [data_cam]: Should Skip: 0.097356
+[INFO] [1796180013.687582222] [data_cam]: Should Skip: 0.097304
+[INFO] [1796180018.642714325] [data_cam]: published msgs: 2900, FPS: 10.000071
+[INFO] [1796180018.687821456] [data_cam]: Should Skip: 0.097421
+[INFO] [1796180023.687518644] [data_cam]: Should Skip: 0.097358
+[INFO] [1796180028.642683056] [data_cam]: published msgs: 3000, FPS: 10.000071
+[INFO] [1796180028.687439570] [data_cam]: Should Skip: -0.002098
+[INFO] [1796180033.687472961] [data_cam]: Should Skip: 0.097321
+[INFO] [1796180038.642694566] [data_cam]: published msgs: 3100, FPS: 10.000010
+[INFO] [1796180038.687330550] [data_cam]: Should Skip: -0.002043
+[INFO] [1796180043.687367025] [data_cam]: Should Skip: 0.097301
+[INFO] [1796180048.642510159] [data_cam]: published msgs: 3200, FPS: 10.000072
+[INFO] [1796180048.687265267] [data_cam]: Should Skip: 0.097305
+[INFO] [1796180053.687242046] [data_cam]: Should Skip: 0.097350
+[INFO] [1796180058.642477535] [data_cam]: published msgs: 3300, FPS: 10.000069
+[INFO] [1796180058.687219079] [data_cam]: Should Skip: 0.097344
+[INFO] [1796180063.687174806] [data_cam]: Should Skip: 0.097406
+[INFO] [1796180068.642483221] [data_cam]: published msgs: 3400, FPS: 10.000071
+[INFO] [1796180068.687158730] [data_cam]: Should Skip: 0.097302
+[INFO] [1796180073.687183288] [data_cam]: Should Skip: 0.097439
+[INFO] [1796180078.642303436] [data_cam]: published msgs: 3500, FPS: 10.000071
+[INFO] [1796180078.687175213] [data_cam]: Should Skip: 0.097302
+[INFO] [1796180083.687162350] [data_cam]: Should Skip: 0.097443
+[INFO] [1796180088.645130877] [data_cam]: published msgs: 3600, FPS: 10.000067
+[INFO] [1796180088.687063563] [data_cam]: Should Skip: -0.002044
+[INFO] [1796180093.687157127] [data_cam]: Should Skip: 0.097439
+[INFO] [1796180098.642124538] [data_cam]: published msgs: 3700, FPS: 10.000071
+[INFO] [1796180098.686957174] [data_cam]: Should Skip: 0.097436
+[INFO] [1796180108.642117916] [data_cam]: published msgs: 3800, FPS: 10.000069
+[INFO] [1796180108.686971108] [data_cam]: Should Skip: 0.097301
+[INFO] [1796180113.686940410] [data_cam]: Should Skip: 0.097435
+[INFO] [1796180118.641997402] [data_cam]: published msgs: 3900, FPS: 10.000067
+[INFO] [1796180118.686883801] [data_cam]: Should Skip: 0.097300
+[INFO] [1796180123.686742810] [data_cam]: Should Skip: 0.097302
+[INFO] [1796180128.641947750] [data_cam]: published msgs: 4000, FPS: 10.000067
+[INFO] [1796180128.686747598] [data_cam]: Should Skip: 0.097437
+[INFO] [1796180133.686746953] [data_cam]: Should Skip: 0.097523
+[INFO] [1796180138.644787761] [data_cam]: published msgs: 4100, FPS: 10.000069
+[INFO] [1796180138.686838700] [data_cam]: Should Skip: 0.097459
+[INFO] [1796180143.686638396] [data_cam]: Should Skip: -0.002001
+[INFO] [1796180148.641864092] [data_cam]: published msgs: 4200, FPS: 10.000066
+[INFO] [1796180148.686650336] [data_cam]: Should Skip: 0.097457
+[INFO] [1796180153.686722436] [data_cam]: Should Skip: 0.097443
+[INFO] [1796180158.641769730] [data_cam]: published msgs: 4300, FPS: 10.000066
+[INFO] [1796180158.686751947] [data_cam]: Should Skip: 0.097449
+[INFO] [1796180163.686736562] [data_cam]: Should Skip: 0.097304
+[INFO] [1796180168.641675322] [data_cam]: published msgs: 4400, FPS: 10.000067
+[INFO] [1796180168.686526514] [data_cam]: Should Skip: -0.002041
+[INFO] [1796180173.686493961] [data_cam]: Should Skip: 0.097524
+[INFO] [1796180178.641598735] [data_cam]: published msgs: 4500, FPS: 10.000065
+[INFO] [1796180178.686475135] [data_cam]: Should Skip: 0.097312
+[INFO] [1796180183.686541453] [data_cam]: Should Skip: 0.097448
+[INFO] [1796180188.644547664] [data_cam]: published msgs: 4600, FPS: 10.000068
+[INFO] [1796180188.686481398] [data_cam]: Should Skip: 0.097449
+[INFO] [1796180193.686382789] [data_cam]: Should Skip: 0.097447
+[INFO] [1796180198.641543418] [data_cam]: published msgs: 4700, FPS: 10.000065
+[INFO] [1796180198.686233394] [data_cam]: Should Skip: 0.097305
+[INFO] [1796180203.686351190] [data_cam]: Should Skip: 0.097455
+[INFO] [1796180208.641466709] [data_cam]: published msgs: 4800, FPS: 10.000064
+[INFO] [1796180208.686421947] [data_cam]: Should Skip: 0.097376
+[INFO] [1796180218.641437042] [data_cam]: published msgs: 4900, FPS: 10.000066
+[INFO] [1796180218.686340559] [data_cam]: Should Skip: 0.097449
+[INFO] [1796180223.686123173] [data_cam]: Should Skip: 0.097442
+[INFO] [1796180228.641370537] [data_cam]: published msgs: 5000, FPS: 10.000063
+[INFO] [1796180228.686233080] [data_cam]: Should Skip: 0.097520
+[INFO] [1796180233.686090024] [data_cam]: Should Skip: 0.097447
+[INFO] [1796180238.641324193] [data_cam]: published msgs: 5100, FPS: 10.000063
+[INFO] [1796180238.685996499] [data_cam]: Should Skip: -0.002041
+[INFO] [1796180243.685985617] [data_cam]: Should Skip: 0.097449
+[INFO] [1796180248.641342851] [data_cam]: published msgs: 5200, FPS: 10.000064
+[INFO] [1796180248.686004385] [data_cam]: Should Skip: -0.002037
+[INFO] [1796180253.685945037] [data_cam]: Should Skip: 0.097315
+[INFO] [1796180258.641085114] [data_cam]: published msgs: 5300, FPS: 10.000065
+[INFO] [1796180258.685854456] [data_cam]: Should Skip: 0.097461
+[INFO] [1796180263.685875608] [data_cam]: Should Skip: 0.097446
+[INFO] [1796180268.644124143] [data_cam]: published msgs: 5400, FPS: 10.000062
+[INFO] [1796180268.685883462] [data_cam]: Should Skip: 0.097379
+[INFO] [1796180273.685829536] [data_cam]: Should Skip: 0.097448
+[INFO] [1796180278.641017003] [data_cam]: published msgs: 5500, FPS: 10.000062
+[INFO] [1796180278.685826030] [data_cam]: Should Skip: 0.097461
+[INFO] [1796180283.685785580] [data_cam]: Should Skip: 0.097454
+[INFO] [1796180288.641054333] [data_cam]: published msgs: 5600, FPS: 10.000064
+[INFO] [1796180288.685746273] [data_cam]: Should Skip: 0.097312
+[INFO] [1796180293.685725797] [data_cam]: Should Skip: 0.097312
+[INFO] [1796180298.640932961] [data_cam]: published msgs: 5700, FPS: 10.000061
+[INFO] [1796180298.685747948] [data_cam]: Should Skip: 0.097454
+[INFO] [1796180303.685690773] [data_cam]: Should Skip: 0.097384
+[INFO] [1796180308.640797212] [data_cam]: published msgs: 5800, FPS: 10.000063
+[INFO] [1796180308.685682969] [data_cam]: Should Skip: 0.097352
+[INFO] [1796180313.685508522] [data_cam]: Should Skip: -0.002006
+[INFO] [1796180318.643680102] [data_cam]: published msgs: 5900, FPS: 10.000060
+[INFO] [1796180318.685573550] [data_cam]: Should Skip: 0.097336
+[INFO] [1796180323.685528009] [data_cam]: Should Skip: 0.097309
+[INFO] [1796180328.640741644] [data_cam]: published msgs: 6000, FPS: 10.000059
+[INFO] [1796180328.685539817] [data_cam]: Should Skip: 0.097515
+[INFO] [1796180333.685516644] [data_cam]: Should Skip: 0.097441
+[INFO] [1796180338.640580279] [data_cam]: published msgs: 6100, FPS: 10.000064
+[INFO] [1796180343.685464953] [data_cam]: Should Skip: 0.097452
+[INFO] [1796180348.640559143] [data_cam]: published msgs: 6200, FPS: 10.000060
+[INFO] [1796180348.685396377] [data_cam]: Should Skip: 0.097451
+[INFO] [1796180353.685380362] [data_cam]: Should Skip: 0.097313
+[INFO] [1796180358.640530342] [data_cam]: published msgs: 6300, FPS: 10.000060
+[INFO] [1796180358.685280934] [data_cam]: Should Skip: 0.097300
+[INFO] [1796180363.685219578] [data_cam]: Should Skip: -0.002046
+[INFO] [1796180368.640502081] [data_cam]: published msgs: 6400, FPS: 10.000060
+[INFO] [1796180368.685330689] [data_cam]: Should Skip: 0.097441
+[INFO] [1796180373.685288369] [data_cam]: Should Skip: 0.097438
+[INFO] [1796180378.640498568] [data_cam]: published msgs: 6500, FPS: 10.000062
+[INFO] [1796180378.685203643] [data_cam]: Should Skip: 0.097439
+[INFO] [1796180383.685158722] [data_cam]: Should Skip: 0.097319
+[INFO] [1796180388.640322347] [data_cam]: published msgs: 6600, FPS: 10.000057
+[INFO] [1796180393.685166129] [data_cam]: Should Skip: 0.097435
+[INFO] [1796180398.640329964] [data_cam]: published msgs: 6700, FPS: 10.000060
+[INFO] [1796180398.685078336] [data_cam]: Should Skip: -0.002048
+[INFO] [1796180403.685019053] [data_cam]: Should Skip: 0.097299
+[INFO] [1796180408.640291061] [data_cam]: published msgs: 6800, FPS: 10.000059
+[INFO] [1796180408.685054462] [data_cam]: Should Skip: 0.097433
+[INFO] [1796180413.684938978] [data_cam]: Should Skip: 0.097300
+[INFO] [1796180418.640196845] [data_cam]: published msgs: 6900, FPS: 10.000059
+[INFO] [1796180418.684977516] [data_cam]: Should Skip: 0.097434
+[INFO] [1796180423.684911558] [data_cam]: Should Skip: 0.097434
+[INFO] [1796180428.640087354] [data_cam]: published msgs: 7000, FPS: 10.000059
+[INFO] [1796180428.684942533] [data_cam]: Should Skip: 0.097434
+[INFO] [1796180433.684827112] [data_cam]: Should Skip: 0.097437
+[INFO] [1796180438.639989302] [data_cam]: published msgs: 7100, FPS: 10.000058
+[INFO] [1796180438.684849676] [data_cam]: Should Skip: 0.097436
+[INFO] [1796180443.684869049] [data_cam]: Should Skip: 0.097437
+[INFO] [1796180448.640060190] [data_cam]: published msgs: 7200, FPS: 10.000040
+[INFO] [1796180448.684813227] [data_cam]: Should Skip: 0.097437
+[INFO] [1796180453.684719942] [data_cam]: Should Skip: 0.097438
+[INFO] [1796180458.639976663] [data_cam]: published msgs: 7300, FPS: 10.000075
+[INFO] [1796180458.684676363] [data_cam]: Should Skip: 0.097300
+[INFO] [1796180463.684647185] [data_cam]: Should Skip: 0.097436
+[INFO] [1796180468.639939748] [data_cam]: published msgs: 7400, FPS: 10.000058
+[INFO] [1796180468.684637182] [data_cam]: Should Skip: 0.097437
+[INFO] [1796180473.684680238] [data_cam]: Should Skip: 0.097433
+[INFO] [1796180478.639849675] [data_cam]: published msgs: 7500, FPS: 10.000055
+[INFO] [1796180478.684605925] [data_cam]: Should Skip: 0.097298
+[INFO] [1796180483.684657118] [data_cam]: Should Skip: 0.097436
+[INFO] [1796180488.642832397] [data_cam]: published msgs: 7600, FPS: 10.000058
+[INFO] [1796180488.684681963] [data_cam]: Should Skip: 0.097687
+[INFO] [1796180493.684498645] [data_cam]: Should Skip: 0.097436
+[INFO] [1796180498.639792433] [data_cam]: published msgs: 7700, FPS: 10.000057
+[INFO] [1796180498.684533602] [data_cam]: Should Skip: 0.097434
+[INFO] [1796180503.684461108] [data_cam]: Should Skip: 0.097436
+[INFO] [1796180508.639673956] [data_cam]: published msgs: 7800, FPS: 10.000057
+[INFO] [1796180508.684399258] [data_cam]: Should Skip: 0.097435
+[INFO] [1796180513.684374375] [data_cam]: Should Skip: 0.097299
+[INFO] [1796180518.639602512] [data_cam]: published msgs: 7900, FPS: 10.000055
+[INFO] [1796180518.684395585] [data_cam]: Should Skip: -0.002053
+[INFO] [1796180523.684329214] [data_cam]: Should Skip: 0.097299
+[INFO] [1796180528.639684807] [data_cam]: published msgs: 8000, FPS: 10.000056
+[INFO] [1796180528.684334863] [data_cam]: Should Skip: 0.097436
+[INFO] [1796180533.684368768] [data_cam]: Should Skip: 0.097436
+[INFO] [1796180538.639540145] [data_cam]: published msgs: 8100, FPS: 10.000055
+[INFO] [1796180538.684289583] [data_cam]: Should Skip: 0.097300
+[INFO] [1796180543.684272249] [data_cam]: Should Skip: 0.097436
+[INFO] [1796180548.642349410] [data_cam]: published msgs: 8200, FPS: 10.000055
+[INFO] [1796180548.684390710] [data_cam]: Should Skip: 0.097433
+[INFO] [1796180553.684281525] [data_cam]: Should Skip: 0.097438
+[INFO] [1796180558.639400426] [data_cam]: published msgs: 8300, FPS: 10.000055
+[INFO] [1796180558.684187264] [data_cam]: Should Skip: 0.097435
+[INFO] [1796180563.684142846] [data_cam]: Should Skip: 0.097299
+[INFO] [1796180568.639339298] [data_cam]: published msgs: 8400, FPS: 10.000055
+[INFO] [1796180568.684123075] [data_cam]: Should Skip: -0.002048
+[INFO] [1796180573.684205033] [data_cam]: Should Skip: 0.097301
+[INFO] [1796180578.639260719] [data_cam]: published msgs: 8500, FPS: 10.000055
+[INFO] [1796180578.684009251] [data_cam]: Should Skip: 0.097436
+[INFO] [1796180583.683969532] [data_cam]: Should Skip: 0.097301
+[INFO] [1796180588.639290985] [data_cam]: published msgs: 8600, FPS: 10.000054
+[INFO] [1796180588.683927555] [data_cam]: Should Skip: 0.097299
+[INFO] [1796180593.683978718] [data_cam]: Should Skip: 0.097445
+[INFO] [1796180598.639220380] [data_cam]: published msgs: 8700, FPS: 10.000053
+[INFO] [1796180603.683928656] [data_cam]: Should Skip: 0.097298
+[INFO] [1796180608.639177640] [data_cam]: published msgs: 8800, FPS: 10.000055
+[INFO] [1796180608.683943344] [data_cam]: Should Skip: 0.097297
+[INFO] [1796180613.683801077] [data_cam]: Should Skip: 0.097436
+[INFO] [1796180618.639112741] [data_cam]: published msgs: 8900, FPS: 10.000054
+[INFO] [1796180618.683857640] [data_cam]: Should Skip: 0.097300
+[INFO] [1796180628.639043150] [data_cam]: published msgs: 9000, FPS: 10.000052
+[INFO] [1796180628.683787748] [data_cam]: Should Skip: 0.097298
+[INFO] [1796180633.683802390] [data_cam]: Should Skip: 0.097435
+[INFO] [1796180638.639496132] [data_cam]: published msgs: 9100, FPS: 10.000055
+[INFO] [1796180638.683865641] [data_cam]: Should Skip: 0.097300
+[INFO] [1796180643.683709569] [data_cam]: Should Skip: 0.097437
+[INFO] [1796180648.638902351] [data_cam]: published msgs: 9200, FPS: 10.000053
+[INFO] [1796180648.683696517] [data_cam]: Should Skip: 0.097438
+[INFO] [1796180653.683701347] [data_cam]: Should Skip: 0.097437
+[INFO] [1796180658.638964753] [data_cam]: published msgs: 9300, FPS: 10.000052
+[INFO] [1796180658.683610588] [data_cam]: Should Skip: 0.097435
+[INFO] [1796180663.683579729] [data_cam]: Should Skip: 0.097437
+[INFO] [1796180668.638831756] [data_cam]: published msgs: 9400, FPS: 10.000052
+[INFO] [1796180668.683600958] [data_cam]: Should Skip: 0.097298
+[INFO] [1796180673.683569261] [data_cam]: Should Skip: 0.097435
+[INFO] [1796180678.638881143] [data_cam]: published msgs: 9500, FPS: 10.000053
+[INFO] [1796180678.683535710] [data_cam]: Should Skip: 0.097299
+[INFO] [1796180683.683505470] [data_cam]: Should Skip: 0.097528
+[INFO] [1796180688.638743595] [data_cam]: published msgs: 9600, FPS: 10.000051
+[INFO] [1796180688.683475178] [data_cam]: Should Skip: 0.097369
+[INFO] [1796180693.683370098] [data_cam]: Should Skip: 0.097437
+[INFO] [1796180698.638631314] [data_cam]: published msgs: 9700, FPS: 10.000053
+[INFO] [1796180698.683454528] [data_cam]: Should Skip: -0.002050
+[INFO] [1796180703.683398986] [data_cam]: Should Skip: 0.097360
+[INFO] [1796180708.638568290] [data_cam]: published msgs: 9800, FPS: 10.000053
+[INFO] [1796180708.683423692] [data_cam]: Should Skip: 0.097436
+[INFO] [1796180713.683343102] [data_cam]: Should Skip: -0.002053
+[INFO] [1796180718.638594676] [data_cam]: published msgs: 9900, FPS: 10.000049
+[INFO] [1796180718.683306840] [data_cam]: Should Skip: 0.097436
+[INFO] [1796180723.683285902] [data_cam]: Should Skip: 0.097300
+[INFO] [1796180728.638504853] [data_cam]: published msgs: 10000, FPS: 10.000049
+[INFO] [1796180728.683234756] [data_cam]: Should Skip: 0.097439
+[INFO] [1796180733.683277224] [data_cam]: Should Skip: 0.097434
+[INFO] [1796180738.638420810] [data_cam]: published msgs: 10100, FPS: 10.000039
+[INFO] [1796180738.683250689] [data_cam]: Should Skip: 0.097441
+[INFO] [1796180743.683182915] [data_cam]: Should Skip: 0.097298
+[INFO] [1796180748.638446378] [data_cam]: published msgs: 10200, FPS: 10.000063
+[INFO] [1796180748.683105274] [data_cam]: Should Skip: -0.001982
+[INFO] [1796180753.683105433] [data_cam]: Should Skip: 0.097434
+[INFO] [1796180758.638330845] [data_cam]: published msgs: 10300, FPS: 10.000055
+[INFO] [1796180758.683173006] [data_cam]: Should Skip: 0.097433
+[INFO] [1796180768.638890033] [data_cam]: published msgs: 10400, FPS: 10.000050
+[INFO] [1796180768.683056765] [data_cam]: Should Skip: 0.097299
+[INFO] [1796180773.682985983] [data_cam]: Should Skip: 0.097301
+[INFO] [1796180778.638543900] [data_cam]: published msgs: 10500, FPS: 10.000044
+[INFO] [1796180778.683112020] [data_cam]: Should Skip: 0.097300
+[INFO] [1796180783.683116694] [data_cam]: Should Skip: 0.097299
+[INFO] [1796180788.638225348] [data_cam]: published msgs: 10600, FPS: 10.000056
+[INFO] [1796180788.682955681] [data_cam]: Should Skip: 0.097438
+[INFO] [1796180793.682968570] [data_cam]: Should Skip: 0.097448
+[INFO] [1796180798.638144410] [data_cam]: published msgs: 10700, FPS: 10.000050
+[INFO] [1796180798.682927322] [data_cam]: Should Skip: 0.097447
+[INFO] [1796180803.682910536] [data_cam]: Should Skip: 0.097308
+[INFO] [1796180808.638105994] [data_cam]: published msgs: 10800, FPS: 10.000049
+[INFO] [1796180808.682871993] [data_cam]: Should Skip: 0.097331
+[INFO] [1796180813.682812772] [data_cam]: Should Skip: 0.097318
+[INFO] [1796180818.638153549] [data_cam]: published msgs: 10900, FPS: 10.000050
+[INFO] [1796180818.682780429] [data_cam]: Should Skip: 0.097318
+[INFO] [1796180828.638048827] [data_cam]: published msgs: 11000, FPS: 10.000049
+[INFO] [1796180828.682787375] [data_cam]: Should Skip: 0.097310
+[INFO] [1796180833.682750537] [data_cam]: Should Skip: 0.097301
+[INFO] [1796180838.637976139] [data_cam]: published msgs: 11100, FPS: 10.000049
+[INFO] [1796180838.682675852] [data_cam]: Should Skip: 0.097301
+[INFO] [1796180843.682705627] [data_cam]: Should Skip: 0.097301
+[INFO] [1796180848.637886180] [data_cam]: published msgs: 11200, FPS: 10.000050
+[INFO] [1796180848.682768616] [data_cam]: Should Skip: 0.097435
+[INFO] [1796180853.682782508] [data_cam]: Should Skip: 0.097441
+[INFO] [1796180858.637842661] [data_cam]: published msgs: 11300, FPS: 10.000050
+[INFO] [1796180858.682618809] [data_cam]: Should Skip: -0.002051
+[INFO] [1796180863.682604873] [data_cam]: Should Skip: 0.097298
+[INFO] [1796180868.637792467] [data_cam]: published msgs: 11400, FPS: 10.000047
+[INFO] [1796180868.682580450] [data_cam]: Should Skip: 0.097436
+[INFO] [1796180873.682566765] [data_cam]: Should Skip: 0.097302
+[INFO] [1796180878.637790820] [data_cam]: published msgs: 11500, FPS: 10.000049
+[INFO] [1796180878.682529453] [data_cam]: Should Skip: 0.097300
+[INFO] [1796180883.682526624] [data_cam]: Should Skip: 0.097303
+[INFO] [1796180888.637686742] [data_cam]: published msgs: 11600, FPS: 10.000049
+[INFO] [1796180888.682545965] [data_cam]: Should Skip: 0.097442
+[INFO] [1796180893.682529500] [data_cam]: Should Skip: 0.097362
+[INFO] [1796180898.637736228] [data_cam]: published msgs: 11700, FPS: 10.000046
+[INFO] [1796180898.682412887] [data_cam]: Should Skip: -0.002056
+[INFO] [1796180908.637584369] [data_cam]: published msgs: 11800, FPS: 10.000049
+[INFO] [1796180908.682385634] [data_cam]: Should Skip: 0.097431
+[INFO] [1796180913.682341244] [data_cam]: Should Skip: 0.097432
+[INFO] [1796180918.637729831] [data_cam]: published msgs: 11900, FPS: 10.000049
+[INFO] [1796180923.682286391] [data_cam]: Should Skip: 0.097304
+[INFO] [1796180928.638089339] [data_cam]: published msgs: 12000, FPS: 10.000047
+[INFO] [1796180928.682306824] [data_cam]: Should Skip: 0.097427
+[INFO] [1796180933.682345827] [data_cam]: Should Skip: 0.097430
+[INFO] [1796180938.637438407] [data_cam]: published msgs: 12100, FPS: 10.000047
+[INFO] [1796180938.682209700] [data_cam]: Should Skip: 0.097289
+[INFO] [1796180943.682176539] [data_cam]: Should Skip: 0.097295
+[INFO] [1796180948.637439588] [data_cam]: published msgs: 12200, FPS: 10.000047
+[INFO] [1796180948.682149718] [data_cam]: Should Skip: 0.097435
+[INFO] [1796180953.682127205] [data_cam]: Should Skip: 0.097293
+[INFO] [1796180958.637464629] [data_cam]: published msgs: 12300, FPS: 10.000047
+[INFO] [1796180958.682114994] [data_cam]: Should Skip: 0.097425
+[INFO] [1796180963.682123610] [data_cam]: Should Skip: 0.097429
+[INFO] [1796180968.637360409] [data_cam]: published msgs: 12400, FPS: 10.000049
+[INFO] [1796180968.682076642] [data_cam]: Should Skip: 0.097291
+[INFO] [1796180973.682077372] [data_cam]: Should Skip: 0.097516
+[INFO] [1796180978.640343672] [data_cam]: published msgs: 12500, FPS: 10.000046
+[INFO] [1796180978.682155665] [data_cam]: Should Skip: 0.097293
+[INFO] [1796180983.681967152] [data_cam]: Should Skip: 0.097533
+[INFO] [1796180988.640302499] [data_cam]: published msgs: 12600, FPS: 10.000046
+[INFO] [1796180988.682155374] [data_cam]: Should Skip: 0.097585
+[INFO] [1796180993.682086249] [data_cam]: Should Skip: 0.097526
+[INFO] [1796180998.637377872] [data_cam]: published msgs: 12700, FPS: 10.000047
+[INFO] [1796180998.682131631] [data_cam]: Should Skip: 0.097522
+[INFO] [1796181003.681924830] [data_cam]: Should Skip: 0.097518
+[INFO] [1796181008.637149837] [data_cam]: published msgs: 12800, FPS: 10.000048
+[INFO] [1796181008.681919630] [data_cam]: Should Skip: 0.097292
+[INFO] [1796181013.681846469] [data_cam]: Should Skip: 0.097521
+[INFO] [1796181018.637150877] [data_cam]: published msgs: 12900, FPS: 10.000044
+[INFO] [1796181018.681904865] [data_cam]: Should Skip: 0.097292
+[INFO] [1796181023.681842336] [data_cam]: Should Skip: 0.097518
+[INFO] [1796181028.637171773] [data_cam]: published msgs: 13000, FPS: 10.000047
+[INFO] [1796181028.681784891] [data_cam]: Should Skip: 0.097521
+[INFO] [1796181033.681841003] [data_cam]: Should Skip: 0.097526
+[INFO] [1796181038.637098810] [data_cam]: published msgs: 13100, FPS: 10.000046
+[INFO] [1796181043.681676667] [data_cam]: Should Skip: 0.097291
+[INFO] [1796181048.636877215] [data_cam]: published msgs: 13200, FPS: 10.000044
+[INFO] [1796181053.681702492] [data_cam]: Should Skip: 0.097293
+[INFO] [1796181058.639958573] [data_cam]: published msgs: 13300, FPS: 10.000047
+[INFO] [1796181058.681839183] [data_cam]: Should Skip: 0.097291
+[INFO] [1796181063.681795584] [data_cam]: Should Skip: 0.097592
+[INFO] [1796181068.637077575] [data_cam]: published msgs: 13400, FPS: 10.000045
+[INFO] [1796181073.681704240] [data_cam]: Should Skip: 0.097519
+[INFO] [1796181078.636827098] [data_cam]: published msgs: 13500, FPS: 10.000046
+[INFO] [1796181083.681557917] [data_cam]: Should Skip: 0.097523
+[INFO] [1796181088.639878228] [data_cam]: published msgs: 13600, FPS: 10.000045
+[INFO] [1796181088.681681968] [data_cam]: Should Skip: -0.002060
+[INFO] [1796181093.681529166] [data_cam]: Should Skip: 0.097517
+[INFO] [1796181098.636722437] [data_cam]: published msgs: 13700, FPS: 10.000044
+[INFO] [1796181098.681500799] [data_cam]: Should Skip: 0.097523
+[INFO] [1796181103.681458932] [data_cam]: Should Skip: -0.002058
+[INFO] [1796181108.636732355] [data_cam]: published msgs: 13800, FPS: 10.000046
+[INFO] [1796181108.681487874] [data_cam]: Should Skip: 0.097522
+[INFO] [1796181113.681454304] [data_cam]: Should Skip: 0.097523
+[INFO] [1796181118.637165425] [data_cam]: published msgs: 13900, FPS: 10.000046
+[INFO] [1796181118.681417996] [data_cam]: Should Skip: 0.097382
+[INFO] [1796181123.681357021] [data_cam]: Should Skip: 0.097526
+[INFO] [1796181128.636623732] [data_cam]: published msgs: 14000, FPS: 10.000043
+[INFO] [1796181128.681361418] [data_cam]: Should Skip: 0.097524
+[INFO] [1796181133.681330757] [data_cam]: Should Skip: -0.002061
+[INFO] [1796181138.636544978] [data_cam]: published msgs: 14100, FPS: 10.000045
+[INFO] [1796181138.681270327] [data_cam]: Should Skip: 0.097522
+[INFO] [1796181148.636549169] [data_cam]: published msgs: 14200, FPS: 10.000044
+[INFO] [1796181148.681271952] [data_cam]: Should Skip: 0.097384
+[INFO] [1796181153.681258075] [data_cam]: Should Skip: 0.097382
+[INFO] [1796181158.636482250] [data_cam]: published msgs: 14300, FPS: 10.000045
+[INFO] [1796181158.681239840] [data_cam]: Should Skip: 0.097383
+[INFO] [1796181163.681287539] [data_cam]: Should Skip: 0.097532
+[INFO] [1796181168.636535081] [data_cam]: published msgs: 14400, FPS: 10.000043
+[INFO] [1796181168.681333988] [data_cam]: Should Skip: 0.097531
+[INFO] [1796181178.636381447] [data_cam]: published msgs: 14500, FPS: 10.000045
+[INFO] [1796181178.681096485] [data_cam]: Should Skip: 0.097385
+[INFO] [1796181183.681144985] [data_cam]: Should Skip: -0.002055
+[INFO] [1796181188.636417493] [data_cam]: published msgs: 14600, FPS: 10.000043
+[INFO] [1796181188.681116866] [data_cam]: Should Skip: 0.097521
+[INFO] [1796181193.681094173] [data_cam]: Should Skip: 0.097446
+[INFO] [1796181198.636291015] [data_cam]: published msgs: 14700, FPS: 10.000044
+[INFO] [1796181198.680994992] [data_cam]: Should Skip: 0.097533
+[INFO] [1796181203.681089814] [data_cam]: Should Skip: 0.097523
+[INFO] [1796181208.636124526] [data_cam]: published msgs: 14800, FPS: 10.000044
+[INFO] [1796181208.681009967] [data_cam]: Should Skip: 0.097530
+[INFO] [1796181213.680943466] [data_cam]: Should Skip: 0.097384
+[INFO] [1796181218.636798064] [data_cam]: published msgs: 14900, FPS: 10.000044
+[INFO] [1796181218.680978995] [data_cam]: Should Skip: 0.097531
+[INFO] [1796181223.680956728] [data_cam]: Should Skip: 0.097380
+[INFO] [1796181228.636079750] [data_cam]: published msgs: 15000, FPS: 9.999981
+[INFO] [1796181228.680941251] [data_cam]: Should Skip: 0.097384
+[INFO] [1796181233.680956465] [data_cam]: Should Skip: 0.097585
+[INFO] [1796181238.636045625] [data_cam]: published msgs: 15100, FPS: 10.000033
+[INFO] [1796181238.680929542] [data_cam]: Should Skip: 0.097388
+[INFO] [1796181243.680817048] [data_cam]: Should Skip: 0.097449
+[INFO] [1796181248.636025330] [data_cam]: published msgs: 15200, FPS: 10.000054
+[INFO] [1796181248.680861768] [data_cam]: Should Skip: 0.097382
+[INFO] [1796181253.680781967] [data_cam]: Should Skip: 0.097519
+[INFO] [1796181258.636243440] [data_cam]: published msgs: 15300, FPS: 10.000043
+[INFO] [1796181258.680910390] [data_cam]: Should Skip: 0.097520
+[INFO] [1796181263.680777137] [data_cam]: Should Skip: 0.097383
+[INFO] [1796181268.635936975] [data_cam]: published msgs: 15400, FPS: 10.000042
+[INFO] [1796181268.680734636] [data_cam]: Should Skip: 0.097523
+[INFO] [1796181273.680734105] [data_cam]: Should Skip: -0.001908
+[INFO] [1796181278.635954153] [data_cam]: published msgs: 15500, FPS: 10.000043
+[INFO] [1796181278.680621217] [data_cam]: Should Skip: -0.001989
+[INFO] [1796181283.680660592] [data_cam]: Should Skip: 0.097522
+[INFO] [1796181288.635880221] [data_cam]: published msgs: 15600, FPS: 10.000042
+[INFO] [1796181288.680655895] [data_cam]: Should Skip: 0.097413
+[INFO] [1796181293.680647454] [data_cam]: Should Skip: -0.001999
+[INFO] [1796181298.635916792] [data_cam]: published msgs: 15700, FPS: 10.000044
+[INFO] [1796181298.680683138] [data_cam]: Should Skip: 0.097381
+[INFO] [1796181303.680542315] [data_cam]: Should Skip: 0.097393
+[INFO] [1796181308.636311351] [data_cam]: published msgs: 15800, FPS: 10.000015
+[INFO] [1796181308.680507007] [data_cam]: Should Skip: -0.001952
+[INFO] [1796181313.680576047] [data_cam]: Should Skip: 0.097380
+[INFO] [1796181318.635686866] [data_cam]: published msgs: 15900, FPS: 10.000068
+[INFO] [1796181318.680524701] [data_cam]: Should Skip: 0.097387
+[INFO] [1796181323.680528500] [data_cam]: Should Skip: 0.097519
+[INFO] [1796181328.635705118] [data_cam]: published msgs: 16000, FPS: 10.000043
+[INFO] [1796181328.680474988] [data_cam]: Should Skip: 0.097583
+[INFO] [1796181333.680428911] [data_cam]: Should Skip: 0.097604
+[INFO] [1796181338.638624563] [data_cam]: published msgs: 16100, FPS: 10.000044
+[INFO] [1796181338.680389320] [data_cam]: Should Skip: 0.097602
+[INFO] [1796181343.680398805] [data_cam]: Should Skip: -0.001995
+[INFO] [1796181348.635593949] [data_cam]: published msgs: 16200, FPS: 10.000040
+[INFO] [1796181348.680407629] [data_cam]: Should Skip: 0.097531
+[INFO] [1796181353.680454043] [data_cam]: Should Skip: 0.097534
+[INFO] [1796181358.635584817] [data_cam]: published msgs: 16300, FPS: 10.000042
+[INFO] [1796181358.680357282] [data_cam]: Should Skip: 0.097525
+[INFO] [1796181363.680322351] [data_cam]: Should Skip: 0.097384
+[INFO] [1796181368.635582418] [data_cam]: published msgs: 16400, FPS: 10.000042
+[INFO] [1796181373.680327336] [data_cam]: Should Skip: 0.097392
+[INFO] [1796181378.635526401] [data_cam]: published msgs: 16500, FPS: 10.000040
+[INFO] [1796181378.680329855] [data_cam]: Should Skip: 0.097528
+[INFO] [1796181383.680235958] [data_cam]: Should Skip: 0.097520
+[INFO] [1796181388.635382743] [data_cam]: published msgs: 16600, FPS: 10.000043
+[INFO] [1796181388.680189056] [data_cam]: Should Skip: 0.097400
+[INFO] [1796181393.680216027] [data_cam]: Should Skip: 0.097520
+[INFO] [1796181398.635392464] [data_cam]: published msgs: 16700, FPS: 10.000043
+[INFO] [1796181403.680190219] [data_cam]: Should Skip: 0.097386
+[INFO] [1796181408.635391434] [data_cam]: published msgs: 16800, FPS: 10.000039
+[INFO] [1796181413.680164063] [data_cam]: Should Skip: 0.097387
+[INFO] [1796181418.635361323] [data_cam]: published msgs: 16900, FPS: 10.000041
+[INFO] [1796181423.680126376] [data_cam]: Should Skip: 0.097531
+[INFO] [1796181428.635219023] [data_cam]: published msgs: 17000, FPS: 10.000042
+[INFO] [1796181428.680096848] [data_cam]: Should Skip: 0.097586
+[INFO] [1796181433.680056197] [data_cam]: Should Skip: 0.097588
+[INFO] [1796181438.635235919] [data_cam]: published msgs: 17100, FPS: 10.000040
+[INFO] [1796181438.680023935] [data_cam]: Should Skip: 0.097400
+[INFO] [1796181443.680021003] [data_cam]: Should Skip: 0.097528
+[INFO] [1796181448.635062473] [data_cam]: published msgs: 17200, FPS: 10.000041
+[INFO] [1796181448.679992225] [data_cam]: Should Skip: 0.097524
+[INFO] [1796181453.680068440] [data_cam]: Should Skip: 0.097383
+[INFO] [1796181458.635220531] [data_cam]: published msgs: 17300, FPS: 10.000041
+[INFO] [1796181463.679945823] [data_cam]: Should Skip: 0.097522
+[INFO] [1796181468.635131704] [data_cam]: published msgs: 17400, FPS: 10.000040
+[INFO] [1796181468.679872113] [data_cam]: Should Skip: -0.001995
+[INFO] [1796181473.679904978] [data_cam]: Should Skip: 0.097520
+[INFO] [1796181478.635095150] [data_cam]: published msgs: 17500, FPS: 10.000040
+[INFO] [1796181478.679914276] [data_cam]: Should Skip: 0.097524
+[INFO] [1796181483.679896174] [data_cam]: Should Skip: 0.097455
+[INFO] [1796181488.634945041] [data_cam]: published msgs: 17600, FPS: 10.000029
+[INFO] [1796181488.679990902] [data_cam]: Should Skip: 0.097541
+[INFO] [1796181493.679829821] [data_cam]: Should Skip: 0.097455
+[INFO] [1796181498.634936365] [data_cam]: published msgs: 17700, FPS: 10.000052
+[INFO] [1796181498.679764006] [data_cam]: Should Skip: 0.097382
+[INFO] [1796181508.635045289] [data_cam]: published msgs: 17800, FPS: 10.000041
+[INFO] [1796181508.679878623] [data_cam]: Should Skip: 0.097525
+[INFO] [1796181513.679754291] [data_cam]: Should Skip: 0.097521
+[INFO] [1796181518.634914873] [data_cam]: published msgs: 17900, FPS: 10.000040
+[INFO] [1796181518.679662881] [data_cam]: Should Skip: 0.097388
+[INFO] [1796181523.679734642] [data_cam]: Should Skip: 0.097382
+[INFO] [1796181528.634811086] [data_cam]: published msgs: 18000, FPS: 10.000039
+[INFO] [1796181528.679721075] [data_cam]: Should Skip: 0.097525
+[INFO] [1796181533.679725876] [data_cam]: Should Skip: 0.097384
+[INFO] [1796181538.634793439] [data_cam]: published msgs: 18100, FPS: 10.000042
+[INFO] [1796181538.679641928] [data_cam]: Should Skip: 0.097382
+[INFO] [1796181543.679658974] [data_cam]: Should Skip: 0.097381
+[INFO] [1796181548.634765706] [data_cam]: published msgs: 18200, FPS: 10.000040
+[INFO] [1796181548.679594345] [data_cam]: Should Skip: 0.097525
+[INFO] [1796181553.679595751] [data_cam]: Should Skip: 0.097525
+[INFO] [1796181558.634749862] [data_cam]: published msgs: 18300, FPS: 10.000039
+[INFO] [1796181558.679578456] [data_cam]: Should Skip: 0.097525
+[INFO] [1796181568.634736302] [data_cam]: published msgs: 18400, FPS: 10.000040
+[INFO] [1796181568.679443657] [data_cam]: Should Skip: 0.097613
+[INFO] [1796181573.679527486] [data_cam]: Should Skip: 0.097637
+[INFO] [1796181578.634638692] [data_cam]: published msgs: 18500, FPS: 10.000040
+[INFO] [1796181578.679465416] [data_cam]: Should Skip: 0.097615
+[INFO] [1796181583.679486816] [data_cam]: Should Skip: 0.097685
+[INFO] [1796181588.634594240] [data_cam]: published msgs: 18600, FPS: 10.000039
+[INFO] [1796181588.679474647] [data_cam]: Should Skip: 0.097616
+[INFO] [1796181598.634584764] [data_cam]: published msgs: 18700, FPS: 10.000040
+[INFO] [1796181598.679406402] [data_cam]: Should Skip: 0.097383
+[INFO] [1796181608.637608091] [data_cam]: published msgs: 18800, FPS: 10.000040
+[INFO] [1796181608.679487778] [data_cam]: Should Skip: 0.097388
+[INFO] [1796181618.634509485] [data_cam]: published msgs: 18900, FPS: 10.000037
+[INFO] [1796181618.679336327] [data_cam]: Should Skip: 0.097617
+[INFO] [1796181623.679298206] [data_cam]: Should Skip: 0.097672
+[INFO] [1796181628.634507928] [data_cam]: published msgs: 19000, FPS: 10.000040
+[INFO] [1796181628.679285421] [data_cam]: Should Skip: 0.097614
+[INFO] [1796181633.679257914] [data_cam]: Should Skip: 0.097388
+[INFO] [1796181638.634541880] [data_cam]: published msgs: 19100, FPS: 10.000040
+[INFO] [1796181638.679213189] [data_cam]: Should Skip: 0.097616
+[INFO] [1796181643.679332348] [data_cam]: Should Skip: 0.097403
+[INFO] [1796181648.634478414] [data_cam]: published msgs: 19200, FPS: 10.000039
+[INFO] [1796181648.679223055] [data_cam]: Should Skip: 0.097618
+[INFO] [1796181653.679214581] [data_cam]: Should Skip: 0.097613
+[INFO] [1796181658.634416472] [data_cam]: published msgs: 19300, FPS: 10.000039
+[INFO] [1796181658.679231178] [data_cam]: Should Skip: 0.097611
+[INFO] [1796181668.634376113] [data_cam]: published msgs: 19400, FPS: 10.000039
+[INFO] [1796181668.679180579] [data_cam]: Should Skip: 0.097618
+[INFO] [1796181673.679274783] [data_cam]: Should Skip: 0.097670
+[INFO] [1796181678.634278757] [data_cam]: published msgs: 19500, FPS: 10.000037
+[INFO] [1796181678.679085617] [data_cam]: Should Skip: 0.097384
+[INFO] [1796181683.679091382] [data_cam]: Should Skip: 0.097620
+[INFO] [1796181688.634386157] [data_cam]: published msgs: 19600, FPS: 10.000040
+[INFO] [1796181688.679019000] [data_cam]: Should Skip: 0.097393
+[INFO] [1796181693.678980761] [data_cam]: Should Skip: 0.097386
+[INFO] [1796181698.634247203] [data_cam]: published msgs: 19700, FPS: 10.000039
+[INFO] [1796181698.679056947] [data_cam]: Should Skip: 0.097623
+[INFO] [1796181708.634195182] [data_cam]: published msgs: 19800, FPS: 10.000026
+[INFO] [1796181708.678982671] [data_cam]: Should Skip: 0.097621
+[INFO] [1796181713.679165009] [data_cam]: Should Skip: 0.097627
+[INFO] [1796181718.634192444] [data_cam]: published msgs: 19900, FPS: 9.999958
+[INFO] [1796181718.679053498] [data_cam]: Should Skip: 0.097390
+[INFO] [1796181723.679056454] [data_cam]: Should Skip: 0.097618
+[INFO] [1796181728.634215639] [data_cam]: published msgs: 20000, FPS: 9.999961
+[INFO] [1796181728.679130453] [data_cam]: Should Skip: 0.097631
+[INFO] [1796181733.679092550] [data_cam]: Should Skip: 0.097620
+[INFO] [1796181738.634268527] [data_cam]: published msgs: 20100, FPS: 9.999958
+[INFO] [1796181738.679089600] [data_cam]: Should Skip: 0.097622
+[INFO] [1796181743.679094934] [data_cam]: Should Skip: 0.097390
+[INFO] [1796181748.634294548] [data_cam]: published msgs: 20200, FPS: 9.999963
+[INFO] [1796181748.679147880] [data_cam]: Should Skip: 0.097388
+[INFO] [1796181753.679102755] [data_cam]: Should Skip: 0.097391
+[INFO] [1796181758.634307565] [data_cam]: published msgs: 20300, FPS: 9.999961
+[INFO] [1796181758.679159421] [data_cam]: Should Skip: 0.097386
+[INFO] [1796181763.679212784] [data_cam]: Should Skip: 0.097621
+[INFO] [1796181768.634445915] [data_cam]: published msgs: 20400, FPS: 9.999962
+[INFO] [1796181773.679260865] [data_cam]: Should Skip: 0.097626
+[INFO] [1796181778.634475130] [data_cam]: published msgs: 20500, FPS: 9.999960
+[INFO] [1796181778.679222623] [data_cam]: Should Skip: 0.097615
+[INFO] [1796181783.679230918] [data_cam]: Should Skip: 0.097614
+[INFO] [1796181788.637574273] [data_cam]: published msgs: 20600, FPS: 9.999965
+[INFO] [1796181788.679336562] [data_cam]: Should Skip: 0.097630
+[INFO] [1796181793.679347891] [data_cam]: Should Skip: 0.097624
+[INFO] [1796181798.634468813] [data_cam]: published msgs: 20700, FPS: 9.999963
+[INFO] [1796181798.679323853] [data_cam]: Should Skip: 0.097460
+[INFO] [1796181803.679298041] [data_cam]: Should Skip: 0.097620
+[INFO] [1796181808.634541158] [data_cam]: published msgs: 20800, FPS: 9.999964
+[INFO] [1796181813.679416585] [data_cam]: Should Skip: 0.097391
+[INFO] [1796181818.637725688] [data_cam]: published msgs: 20900, FPS: 9.999965
+[INFO] [1796181818.679506713] [data_cam]: Should Skip: 0.097393
+[INFO] [1796181823.679446273] [data_cam]: Should Skip: 0.097389
+[INFO] [1796181828.634593610] [data_cam]: published msgs: 21000, FPS: 9.999962
+[INFO] [1796181828.679470890] [data_cam]: Should Skip: 0.097677
+[INFO] [1796181833.679414405] [data_cam]: Should Skip: 0.097684
+[INFO] [1796181838.634819191] [data_cam]: published msgs: 21100, FPS: 9.999968
+[INFO] [1796181838.679492788] [data_cam]: Should Skip: 0.097620
+[INFO] [1796181843.679527637] [data_cam]: Should Skip: -0.001992
+[INFO] [1796181848.634722333] [data_cam]: published msgs: 21200, FPS: 9.999966
+[INFO] [1796181853.679571186] [data_cam]: Should Skip: 0.097622
+[INFO] [1796181858.634706252] [data_cam]: published msgs: 21300, FPS: 9.999965
+[INFO] [1796181858.679563097] [data_cam]: Should Skip: 0.097620
+[INFO] [1796181863.679563062] [data_cam]: Should Skip: 0.097386
+[INFO] [1796181868.634738672] [data_cam]: published msgs: 21400, FPS: 9.999967
+[INFO] [1796181868.679617595] [data_cam]: Should Skip: 0.097619
+[INFO] [1796181873.679632555] [data_cam]: Should Skip: 0.097389
+[INFO] [1796181878.634803220] [data_cam]: published msgs: 21500, FPS: 9.999967
+[INFO] [1796181878.679593063] [data_cam]: Should Skip: 0.097617
+[INFO] [1796181883.679574144] [data_cam]: Should Skip: 0.097401
+[INFO] [1796181888.634841973] [data_cam]: published msgs: 21600, FPS: 10.000029
+[INFO] [1796181888.679672393] [data_cam]: Should Skip: 0.097395
+[INFO] [1796181893.679627514] [data_cam]: Should Skip: 0.097617
+[INFO] [1796181898.635047722] [data_cam]: published msgs: 21700, FPS: 9.999966
+[INFO] [1796181898.679690995] [data_cam]: Should Skip: 0.097619
+[INFO] [1796181903.679642743] [data_cam]: Should Skip: 0.097615
+[INFO] [1796181908.634854972] [data_cam]: published msgs: 21800, FPS: 9.999973
+[INFO] [1796181908.679730028] [data_cam]: Should Skip: 0.097685
+[INFO] [1796181913.679992000] [data_cam]: Should Skip: 0.097633
+[INFO] [1796181918.634887109] [data_cam]: published msgs: 21900, FPS: 9.999968
+[INFO] [1796181918.679683557] [data_cam]: Should Skip: -0.001983
+[INFO] [1796181923.679708954] [data_cam]: Should Skip: 0.097632
+[INFO] [1796181928.634957150] [data_cam]: published msgs: 22000, FPS: 9.999970
+[INFO] [1796181928.679860679] [data_cam]: Should Skip: 0.097390
+[INFO] [1796181933.679788192] [data_cam]: Should Skip: 0.097394
+[INFO] [1796181938.635002353] [data_cam]: published msgs: 22100, FPS: 9.999953
+[INFO] [1796181938.679759935] [data_cam]: Should Skip: 0.097459
+[INFO] [1796181943.679888036] [data_cam]: Should Skip: 0.097623
+[INFO] [1796181948.634994217] [data_cam]: published msgs: 22200, FPS: 9.999988
+[INFO] [1796181948.679970976] [data_cam]: Should Skip: 0.097613
+[INFO] [1796181953.679867810] [data_cam]: Should Skip: 0.097681
+[INFO] [1796181958.635059562] [data_cam]: published msgs: 22300, FPS: 9.999971
+[INFO] [1796181958.679788856] [data_cam]: Should Skip: 0.097617
+[INFO] [1796181963.680017886] [data_cam]: Should Skip: 0.097613
+[INFO] [1796181968.635167878] [data_cam]: published msgs: 22400, FPS: 9.999973
+[INFO] [1796181968.679928568] [data_cam]: Should Skip: 0.097631
+[INFO] [1796181973.679925755] [data_cam]: Should Skip: 0.097392
+[INFO] [1796181978.635078550] [data_cam]: published msgs: 22500, FPS: 9.999969
+[INFO] [1796181978.679946420] [data_cam]: Should Skip: 0.097615
+[INFO] [1796181983.679942520] [data_cam]: Should Skip: 0.097617
+[INFO] [1796181988.635197741] [data_cam]: published msgs: 22600, FPS: 9.999974
+[INFO] [1796181988.679979639] [data_cam]: Should Skip: 0.097387
+[INFO] [1796181993.679993897] [data_cam]: Should Skip: 0.097653
+[INFO] [1796181998.635119851] [data_cam]: published msgs: 22700, FPS: 9.999974
+[INFO] [1796181998.679924436] [data_cam]: Should Skip: 0.097398
+[INFO] [1796182003.679976042] [data_cam]: Should Skip: 0.097386
+[INFO] [1796182008.635248844] [data_cam]: published msgs: 22800, FPS: 9.999971
+[INFO] [1796182008.679993249] [data_cam]: Should Skip: 0.097457
+[INFO] [1796182013.680020041] [data_cam]: Should Skip: 0.097625
+[INFO] [1796182018.635216937] [data_cam]: published msgs: 22900, FPS: 9.999974
+[INFO] [1796182018.680056821] [data_cam]: Should Skip: 0.097400
+[INFO] [1796182023.680051690] [data_cam]: Should Skip: 0.097677
+[INFO] [1796182028.635227928] [data_cam]: published msgs: 23000, FPS: 9.999974
+[INFO] [1796182028.679995062] [data_cam]: Should Skip: -0.002050
+[INFO] [1796182033.680314445] [data_cam]: Should Skip: 0.097616
+[INFO] [1796182038.635352261] [data_cam]: published msgs: 23100, FPS: 9.999974
+[INFO] [1796182038.680106685] [data_cam]: Should Skip: 0.097390
+[INFO] [1796182043.680056081] [data_cam]: Should Skip: 0.097387
+[INFO] [1796182048.638392119] [data_cam]: published msgs: 23200, FPS: 9.999976
+[INFO] [1796182048.680173303] [data_cam]: Should Skip: 0.097693
+[INFO] [1796182053.680233140] [data_cam]: Should Skip: 0.097622
+[INFO] [1796182058.635266155] [data_cam]: published msgs: 23300, FPS: 9.999975
+[INFO] [1796182058.680104858] [data_cam]: Should Skip: 0.097622
+[INFO] [1796182063.680151246] [data_cam]: Should Skip: 0.097617
+[INFO] [1796182068.635317094] [data_cam]: published msgs: 23400, FPS: 9.999975
+[INFO] [1796182068.680226667] [data_cam]: Should Skip: 0.097386
+[INFO] [1796182073.680124430] [data_cam]: Should Skip: 0.097392
+[INFO] [1796182078.635458224] [data_cam]: published msgs: 23500, FPS: 9.999978
+[INFO] [1796182078.680165696] [data_cam]: Should Skip: 0.097396
+[INFO] [1796182083.680177716] [data_cam]: Should Skip: 0.097616
+[INFO] [1796182088.635411697] [data_cam]: published msgs: 23600, FPS: 9.999976
+[INFO] [1796182088.680131832] [data_cam]: Should Skip: 0.097390
+[INFO] [1796182093.680193497] [data_cam]: Should Skip: 0.097391
+[INFO] [1796182098.635365311] [data_cam]: published msgs: 23700, FPS: 9.999976
+[INFO] [1796182098.680188210] [data_ca

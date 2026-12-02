@@ -1,0 +1,25 @@
+{
+  "repository": "https://github.com/ros2/rosbag2",
+  "tag": "0.15.12",
+  "license": "Apache-2.0",
+  "files": {
+    "LICENSE": {
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "CMakeLists.txt": {
+      "sha256": "02ac48038dc4f39c2eaaefb44363f049b2c53290efe4fe8277cf17742e0e06ae"
+    },
+    "include/rosbag2_storage_mcap/visibility_control.hpp": {
+      "sha256": "e658061bfb85d1df0d10f0e60df2d5da1b813133af7f98a33a43cb44245b2e21"
+    },
+    "include/rosbag2_storage_mcap/message_definition_cache.hpp": {
+      "sha256": "f9804bbb6a4b3dc3c07dbc9f7e089d3090762ec0dc9887f97c4fddd7709fc1de"
+    },
+    "src/mcap_storage.cpp": {
+      "sha256": "df8aaa2c7a2e73f594c065b47c75fd40be608e4357707c95e6b010d5caaa43c3"
+    },
+    "src/message_definition_cache.cpp": {
+      "sha256": "efa09585a8f5b09fdc27de7a54f3b10b6b72765452229aba9f494d3883359428"
+    }
+  }
+}

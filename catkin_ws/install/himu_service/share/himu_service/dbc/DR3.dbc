@@ -1,0 +1,63 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 2164982199 DriveMotionInfo: 7 Vector__XXX
+ SG_ wheel_pulse : 24|32@1- (1,0) [-2147483648|2147483647] "" Vector__XXX
+ SG_ drive_wheel_rpm : 8|16@1- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ drive_No : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ 
+BO_ 2164982217 GearInfo: 8 Vector__XXX
+ SG_ gear_status : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2164982194 MotionInfo: 6 Vector__XXX
+ SG_ rad_wheel : 32|16@1- (0.001,0) [-32.768|32.767] "" Vector__XXX
+ SG_ y_speed : 16|16@1- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ x_speed : 0|16@1- (1,0) [-32768|32767] "" Vector__XXX
+ 
+CM_ BO_ 2164982199 "驱动器运动信息,读取轮脉冲";
+CM_ SG_ 2164982199 drive_loc_val "单位：脉冲数";
+CM_ SG_ 2164982199 drive_wheel_rpm "转速 单位:RPM";
+CM_ SG_ 2164982199 drive_No "byte 0 ; 驱动编号 ;  0为左 1为右(待确认)";
+
+CM_ BO_ 2164982217 "档位信息,读取档位状态";
+CM_ SG_ 2164982217 gear_status "0:空挡 1:前进档 2:后退档 3:驻车档";
+
+BA_DEF_  "MultiplexExtEnabled" ENUM  "No","Yes";
+BA_DEF_  "BusType" STRING ;
+BA_DEF_DEF_  "MultiplexExtEnabled" "No";
+BA_DEF_DEF_  "BusType" "CAN";

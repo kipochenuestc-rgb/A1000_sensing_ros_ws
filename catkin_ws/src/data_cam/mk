@@ -1,0 +1,4 @@
+export ROS2_BUILD_SHM_MSG_CONFIG_FILE=/root/ros_ws/xbrain_msgs/build_shm_msg_config.yml
+reset;
+colcon build --cmake-force-configure --cmake-args -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=/toolchain.cmake --packages-up-to data_cam
+#reset;colcon_arm build

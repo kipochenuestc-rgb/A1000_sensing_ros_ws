@@ -1,0 +1,10 @@
+build aarch64:
+  image: 192.168.1.110/perception/ros-cross-build:humble
+  stage: build
+  tags:
+    - gpu
+  script:
+    - colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=/toolchain.cmake --packages-up-to data_cam
+  artifacts:
+    paths:
+      - install

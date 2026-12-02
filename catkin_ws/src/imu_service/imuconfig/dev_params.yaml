@@ -1,0 +1,6 @@
+/himu_service:
+  ros__parameters:
+    device_id: '98110000042412180006'
+    device_type: STARJ_DR3+
+    app_key: A4ho5d26559g
+    app_secret: 09b2ef500d3c3938

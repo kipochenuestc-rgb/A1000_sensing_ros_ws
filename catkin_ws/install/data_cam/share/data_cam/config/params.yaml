@@ -1,0 +1,46 @@
+/data_cam:
+    ros__parameters:
+        camera_count: 5
+        pub_fps: 20
+        global: true # enable global image mode, group 5 views into one
+        global_topic: "Data_Cam_Global"
+        camera_0:
+            enabled: true
+            topic: "Data_Cam_Front"
+            type: 2 # 0:usb, 1:ip, 2:a1000
+            camera_id: "5"
+            view_id: 2 # ISP_VIEW0 = 1, ISP_VIEW1 = 2
+            fps: 10
+            scaler: 0.4166666666666667
+        camera_1:
+            enabled: true
+            topic: "Data_Cam_Rear"
+            type: 2
+            camera_id: "7"
+            view_id: 2
+            fps: 10
+            scaler: 0.4166666666666667
+        camera_2:
+            enabled: true
+            topic: "Data_Cam_Left"
+            type: 2
+            camera_id: "4"
+            view_id: 2
+            fps: 10
+            scaler: 0.4166666666666667
+        camera_3:
+            enabled: true
+            topic: "Data_Cam_Right"
+            type: 2
+            camera_id: "6"
+            view_id: 2
+            fps: 10
+            scaler: 0.4166666666666667
+        camera_4:
+            enabled: false
+            topic: "Data_Cam_FrontWide"
+            type: 2
+            camera_id: "0"
+            view_id: 2
+            fps: 10
+            scaler: 0.83334 # 2/3

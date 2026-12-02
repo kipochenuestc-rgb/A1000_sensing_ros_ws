@@ -1,0 +1,60 @@
+{
+  "schema": "hasco_raw41_camera_lidar_numbering_v1",
+  "domain": 41,
+  "legacy_to_current_camera_id": {
+    "0": 1,
+    "1": 2,
+    "2": 0,
+    "3": 3
+  },
+  "reference_camera": 1,
+  "reference_frame": "calib_cam1_optical",
+  "reference_note": "Same physical optical frame as legacy camera 0; matrices unchanged.",
+  "mosaic_pixels_reordered": false,
+  "sensor_headers_rewritten": false,
+  "aggregate_image_topic": "/Data_Cam_Global",
+  "aggregate_image_frame": "Data_Cam_Front",
+  "aggregate_image_note": "Driver mosaic header is not an individual camera optical frame.",
+  "cameras": [
+    {
+      "camera_id": 0,
+      "legacy_camera_id": 2,
+      "camera_frame": "calib_cam0_optical",
+      "quadrant": "bl",
+      "lidar_id": 0,
+      "lidar_frame": "calib_lidar0_native",
+      "lidar_topic": "/point_cloud_hasco1",
+      "lidar_ip": "192.168.225.106"
+    },
+    {
+      "camera_id": 1,
+      "legacy_camera_id": 0,
+      "camera_frame": "calib_cam1_optical",
+      "quadrant": "br",
+      "lidar_id": 1,
+      "lidar_frame": "calib_lidar1_native",
+      "lidar_topic": "/point_cloud_hasco2",
+      "lidar_ip": "192.168.225.107"
+    },
+    {
+      "camera_id": 2,
+      "legacy_camera_id": 1,
+      "camera_frame": "calib_cam2_optical",
+      "quadrant": "tr",
+      "lidar_id": 2,
+      "lidar_frame": "calib_lidar2_native",
+      "lidar_topic": "/point_cloud_hasco3",
+      "lidar_ip": "192.168.225.108"
+    },
+    {
+      "camera_id": 3,
+      "legacy_camera_id": 3,
+      "camera_frame": "calib_cam3_optical",
+      "quadrant": "tl",
+      "lidar_id": 3,
+      "lidar_frame": "calib_lidar3_native",
+      "lidar_topic": "/point_cloud_hasco4",
+      "lidar_ip": "192.168.225.109"
+    }
+  ]
+}

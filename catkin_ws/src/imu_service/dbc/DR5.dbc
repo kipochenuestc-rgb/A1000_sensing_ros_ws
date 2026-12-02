@@ -1,0 +1,296 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1304 ID0x518: 8 Vector__XXX
+ SG_ RX_BR_test : 55|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ RX_BL_test : 39|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ RX_FR_test : 23|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ RX_FL_test : 7|16@0- (1,0) [-32768|32767] "" Vector__XXX
+
+BO_ 1303 ID0x517: 8 Vector__XXX
+ SG_ RX_BR_Speed : 55|8@0- (0.1,0) [0|0255] "" Vector__XXX
+ SG_ RX_BR_RPM : 39|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ RX_BR : 7|32@0- (1,0) [-2147483648|2147483647] "" Vector__XXX
+
+BO_ 1302 ID0x516: 8 Vector__XXX
+ SG_ RX_BL_Speed : 55|8@0- (0.1,0) [-100|100] "" Vector__XXX
+ SG_ RX_BL_RPM : 39|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ RX_BL : 7|32@0- (1,0) [-2147483648|2147483647] "" Vector__XXX
+
+BO_ 1301 ID0x515: 8 Vector__XXX
+ SG_ RX_FR_Speed : 55|8@0- (0.1,0) [-100|100] "" Vector__XXX
+ SG_ RX_FR_RPM : 39|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ RX_FR : 7|32@0- (1,0) [-2147483648|2147483647] "" Vector__XXX
+
+BO_ 1300 ID0x514: 8 Vector__XXX
+ SG_ TX_TargetHornCtl : 7|8@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1299 ID0x513: 8 Vector__XXX
+ SG_ TX_TargetBigCtl : 7|8@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1298 ID0x512: 8 Vector__XXX
+ SG_ TX_TargetRgtCtl : 7|8@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1297 ID0x511: 8 Vector__XXX
+ SG_ TX_TargetLftCtl : 7|8@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1296 ID0x510: 8 Vector__XXX
+ SG_ TX_Exit : 7|8@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1288 ID0x508: 8 Vector__XXX
+ SG_ Remote_SD : 47|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ Remote_SC : 45|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ Remote_SB : 43|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ Remote_SA : 41|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ Remote_V2 : 39|4@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ Remote_V1 : 35|4@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ Remote_RU : 23|8@0+ (1,0) [0|200] "" Vector__XXX
+ SG_ Remote_RL : 31|8@0+ (1,0) [0|200] "" Vector__XXX
+ SG_ Remote_LU : 7|8@0+ (1,0) [0|200] "" Vector__XXX
+ SG_ Remote_LL : 15|8@0+ (1,0) [0|200] "" Vector__XXX
+
+BO_ 1287 ID0x507: 8 Vector__XXX
+ SG_ Numbering17 : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Numbering16 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Numbering15 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Numbering14 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Numbering13 : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Numbering12 : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Numbering11 : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1286 ID0x506: 8 Vector__XXX
+ SG_ Numbering9 : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Numbering8 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Numbering7 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Numbering6 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Numbering5 : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Numbering4 : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Numbering3 : 7|8@0+ (1,0)  [0|255] "" Vector__XXX
+ SG_ Numbering10: 63|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1289 ID0x509: 8 Vector__XXX
+ SG_ RX_FL_Speed: 55|8@0- (0.1,0) [0|0255] "" Vector__XXX
+ SG_ RX_FL_RPM  : 39|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ RX_FL      : 7|32@0- (1,0) [-2147483648|2147483647] "" Vector__XXX
+
+BO_ 1285 ID0x505: 8 Vector__XXX
+ SG_ RX_ActualMotoSpdF: 7|16@0- (1,0)  [-32768|32767] "" Vector__XXX
+ SG_ RX_SOCC          : 23|16@0- (0.1,-400) [-255|255] "" Vector__XXX
+ SG_ RX_ActualMotoSpdB: 39|16@0- (1,0)  [-32768|32767] "" Vector__XXX
+ SG_ Numbering1       : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Numbering2       : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1284 ID0x504: 8 Vector__XXX
+ SG_ RX_SteerBSts_1: 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RX_SteerBSts_2: 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RX_SteerBSts_3: 23|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RX_BrakeSts_1 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RX_BrakeSts_2 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RX_SOCV       : 47|16@0- (0.1,0)  [-32768|32767] "" Vector__XXX
+
+BO_ 1283 ID0x503: 8 Vector__XXX
+ SG_ RX_SOC                : 7|8@0- (1,0) [0|100] "" Vector__XXX
+ SG_ RX_SOCT               : 15|8@0- (1,-50) [-100|100] "" Vector__XXX
+ SG_ RX_MotoFSts           : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RX_MotoBSts           : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RX_SteerFSts_1        : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RX_SteerFSts_2        : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RX_SteerFSts_3        : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RX_front_steer_stalled: 56|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_back_steer_stalled : 57|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1282 ID0x502: 8 Vector__XXX
+ SG_ RX_ActualStatus        : 1|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ RX_ActualGearSts       : 3|2@0+ (1,0) [1|3] "" Vector__XXX
+ SG_ RX_ActualLftLgtSts     : 4|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_ActualRftLgtSts     : 5|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_ActualLgtSts        : 6|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_ActualbrkSts        : 7|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_ActualSpeed         : 15|8@0- (0.1,0) [-6|6] "" Vector__XXX
+ SG_ RX_ActualSteeringAngleF: 23|8@0- (1,0) [-17|17] "" Vector__XXX 
+ SG_ RX_ActualSteeringAngleB: 31|8@0- (1,0) [-17|17] "" Vector__XXX 
+ SG_ RX_ActualBrakePressure : 39|8@0+ (1,0) [0|80] "" Vector__XXX
+ SG_ RX_ActualEpbSts        : 40|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_ActualbackSts       : 41|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_ActualHornSts       : 42|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_CAN0Receive_PC_501  : 48|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_CAN0Receive_RMC_301 : 49|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_CAN1Receive_EPS_18f : 50|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_CAN1Receive_EBS_142 : 51|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_CAN2Receive_MOTO_603: 52|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_CAN1Receive_EPS_19f : 53|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_CAN2Receive_MOTO_613: 54|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_Steer_ErrorF        : 55|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_Steer_ErrorB        : 56|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_Brake_Error         : 57|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_MotoErrorF          : 58|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_MotoErrorB          : 59|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_FT_Error            : 60|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_BT_Error            : 61|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_Button_Error        : 62|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RX_stop_by_ft_or_bt_Error  : 63|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1281 ID0x501: 8 Vector__XXX
+ SG_ TX_TargetSteerAngleB: 31|8@0- (1,0) [-17|17] "" Vector__XXX
+ SG_ TX_TargetSteerAngleF: 23|8@0- (1,0) [-17|17] "" Vector__XXX
+ SG_ TX_TargetMotoSpd    : 15|8@0- (0.1,0) [-60|60] "" Vector__XXX
+ SG_ TX_ThrottleEnable   : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TX_TargetBrakePress : 39|8@0- (1,0) [0|80] "" Vector__XXX
+ SG_ TX_SteeringChose    : 5|2@0+ (1,0) [1|3] "" Vector__XXX
+ SG_ TX_SteerEnable      : 2|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TX_LgtEnable        : 3|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TX_BrakeEnable      : 1|1@0+ (1,0) [0|1] "" Vector__XXX
+
+
+
+CM_ SG_ 1287 Numbering17 "1";
+CM_ SG_ 1287 Numbering16 "0";
+CM_ SG_ 1287 Numbering15 "0";
+CM_ SG_ 1287 Numbering14 "0";
+CM_ SG_ 1287 Numbering13 "0";
+CM_ SG_ 1287 Numbering12 "0";
+CM_ SG_ 1287 Numbering11 "Z";
+CM_ SG_ 1286 Numbering9 "C";
+CM_ SG_ 1286 Numbering8 "N";
+CM_ SG_ 1286 Numbering7 "2";
+CM_ SG_ 1286 Numbering6 "A";
+CM_ SG_ 1286 Numbering5 "D";
+CM_ SG_ 1286 Numbering4 "D";
+CM_ SG_ 1286 Numbering3 "A";
+CM_ SG_ 1286 Numbering10 "3";
+CM_ SG_ 1285 Numbering2 "S";
+CM_ SG_ 1285 Numbering1 "L";
+CM_ SG_ 1284 RX_BrakeSts_2 "0x01 电流采样故障
+0x02 驱动故障
+0x04 磁编故障
+0x08 压力传感器故障
+0x10 踏板位置传感器故障
+0x20 机械故障
+0x40 其他故障";
+CM_ SG_ 1284 RX_BrakeSts_1 "0x01 过载故障
+0x02 过温或过压故障
+0x04 MOS短路故障
+0x08 电源欠压故障
+0x10 电源过压故障
+0x20 压力不足
+0x40 缺相故障
+0x80 通讯故障
+0x21 控制器机型被修改";
+CM_ SG_ 1284 RX_SteerBSts_3 "0x01 供电电压过低
+0x02 电压偏低
+0x04 供电电压偏高
+0x08 供电电压超限
+0x10 供电电压过高
+0x20 P信号丢失
+0x40 S信号丢失
+0x80 扭矩信号丢失";
+CM_ SG_ 1284 RX_SteerBSts_2 "0x01 S信号占空比超限
+0x02 传感器游标算法异常
+0x04 ECU内部故障1
+0x08 ECU内部故障2
+0x10 ECU内部故障3";
+CM_ SG_ 1284 RX_SteerBSts_1 "0x01 扭矩传感器供电异常
+0x02 过流
+0x04 欠流
+0x08 扭矩转角传感器短路
+0x10 过压
+0x20 P信号周期超限
+0x40 P信号占空比超限
+0x80 S信号周期超限";
+CM_ SG_ 1283 RX_SteerFSts_3 "0x01 供电电压过低
+0x02 电压偏低
+0x04 供电电压偏高
+0x08 供电电压超限
+0x10 供电电压过高
+0x20 P信号丢失
+0x40 S信号丢失
+0x80 扭矩信号丢失";
+CM_ SG_ 1283 RX_SteerFSts_2 "0x01 S信号占空比超限
+0x02 传感器游标算法异常
+0x04 ECU内部故障1
+0x08 ECU内部故障2
+0x10 ECU内部故障3";
+CM_ SG_ 1283 RX_SteerFSts_1 "0x01 扭矩传感器供电异常
+0x02 过流
+0x04 欠流
+0x08 扭矩转角传感器短路
+0x10 过压
+0x20 P信号周期超限
+0x40 P信号占空比超限
+0x80 S信号周期超限";
+CM_ SG_ 1283 RX_MotoBSts "0x01 操作顺序错误
+0x02 继电器故障
+0x03 控制器硬件过流
+0x04 控制器温度过高
+0x06 电流传感器故障
+0x07 预充电故障
+0x09 系统电压过低
+0x10 系统电压过高
+0x11 电机温度过高
+0x13 加速器故障
+0x17 控制器温度过低
+0x20 控制器软件过流
+0x21 控制器机型被修改";
+CM_ SG_ 1283 RX_MotoFSts "0x01 操作顺序错误
+0x02 继电器故障
+0x03 控制器硬件过流
+0x04 控制器温度过高
+0x06 电流传感器故障
+0x07 预充电故障
+0x09 系统电压过低
+0x10 系统电压过高
+0x11 电机温度过高
+0x13 加速器故障
+0x17 控制器温度过低
+0x20 控制器软件过流
+0x21 控制器机型被修改";
+BA_DEF_ SG_  "GenSigSendType" ENUM  "Cyclic","OnWrite","OnWriteWithRepetition","OnChange","OnChangeWithRepetition","IfActive","IfActiveWithRepetition","NoSigSendType";
+BA_DEF_ SG_  "GenSigInactiveValue" INT 0 0;
+BA_DEF_ BO_  "GenMsgCycleTime" INT 0 0;
+BA_DEF_ BO_  "GenMsgSendType" ENUM  "Cyclic","not_used","not_used","not_used","not_used","Cyclic","not_used","IfActive","NoMsgSendType";
+BA_DEF_ BU_  "NmStationAddress" HEX 0 0;
+BA_DEF_  "DBName" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_DEF_  "GenSigSendType" "Cyclic";
+BA_DEF_DEF_  "GenSigInactiveValue" 0;
+BA_DEF_DEF_  "GenMsgCycleTime" 0;
+BA_DEF_DEF_  "GenMsgSendType" "NoMsgSendType";
+BA_DEF_DEF_  "NmStationAddress" 0;
+BA_DEF_DEF_  "DBName" "";
+BA_DEF_DEF_  "BusType" "CAN";
+BA_ "DBName" "________________USERCAN";

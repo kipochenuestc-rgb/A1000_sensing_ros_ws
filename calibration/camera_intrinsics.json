@@ -1,0 +1,189 @@
+{
+  "status": "new_rig_intrinsics_verified_extrinsics_pending",
+  "board_file": "aprilgrid_6x6.yaml",
+  "reference_camera": 1,
+  "reference_frame": "calib_cam1_optical",
+  "coordinate_convention": "camera_optical",
+  "output_coordinate_convention": "camera_optical",
+  "pixel_geometry_coordinate_convention": "camera_optical",
+  "board_layout": "supplied_calib_io_6x6_ids_increase_left_to_right_bottom_to_top",
+  "marker_border_bits": 2,
+  "quadrant_to_camera": {
+    "tl": 3,
+    "tr": 2,
+    "bl": 0,
+    "br": 1
+  },
+  "quadrant_mapping_verified": true,
+  "cameras": {
+    "1": {
+      "i2c_address": 102,
+      "model": "fisheye_KB4_full_fov",
+      "image_size": [
+        800,
+        640
+      ],
+      "K": [
+        [
+          201.10109375000002,
+          0.0,
+          401.2173158333334
+        ],
+        [
+          0.0,
+          201.02381625,
+          318.44661083333335
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "D": [
+        0.058711,
+        -0.010836,
+        -0.000235,
+        0.000214
+      ],
+      "intrinsics_verified": true,
+      "channel_mapping_verified_from_driver": true,
+      "model_confirmed_for_current_project": true,
+      "distortion_coefficient_order": [
+        "k1",
+        "k2",
+        "k3",
+        "k4"
+      ],
+      "intrinsics_source": "/home/k/Inspection vehicle/Hasco/calibration_data/rig_C_01/config/sensor_parameter_readback.json",
+      "legacy_camera_id": 0
+    },
+    "2": {
+      "i2c_address": 103,
+      "model": "fisheye_KB4_full_fov",
+      "image_size": [
+        800,
+        640
+      ],
+      "K": [
+        [
+          202.17248916666668,
+          0.0,
+          400.67261833333333
+        ],
+        [
+          0.0,
+          202.14623083333333,
+          319.5687066666667
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "D": [
+        0.057945,
+        -0.011059,
+        0.000188,
+        5e-05
+      ],
+      "intrinsics_verified": true,
+      "channel_mapping_verified_from_driver": true,
+      "model_confirmed_for_current_project": true,
+      "distortion_coefficient_order": [
+        "k1",
+        "k2",
+        "k3",
+        "k4"
+      ],
+      "intrinsics_source": "/home/k/Inspection vehicle/Hasco/calibration_data/rig_C_01/config/sensor_parameter_readback.json",
+      "legacy_camera_id": 1
+    },
+    "0": {
+      "i2c_address": 100,
+      "model": "fisheye_KB4_full_fov",
+      "image_size": [
+        800,
+        640
+      ],
+      "K": [
+        [
+          201.30220583333335,
+          0.0,
+          401.0333975
+        ],
+        [
+          0.0,
+          201.28145125,
+          319.0756783333333
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "D": [
+        0.057195,
+        -0.010485,
+        -0.000231,
+        0.000216
+      ],
+      "intrinsics_verified": true,
+      "channel_mapping_verified_from_driver": true,
+      "model_confirmed_for_current_project": true,
+      "distortion_coefficient_order": [
+        "k1",
+        "k2",
+        "k3",
+        "k4"
+      ],
+      "intrinsics_source": "/home/k/Inspection vehicle/Hasco/calibration_data/rig_C_01/config/sensor_parameter_readback.json",
+      "legacy_camera_id": 2
+    },
+    "3": {
+      "i2c_address": 101,
+      "model": "fisheye_KB4_full_fov",
+      "image_size": [
+        800,
+        640
+      ],
+      "K": [
+        [
+          202.35417791666669,
+          0.0,
+          399.3328216666667
+        ],
+        [
+          0.0,
+          202.33447958333335,
+          318.67827
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "D": [
+        0.057044,
+        -0.00987,
+        -0.000618,
+        0.000258
+      ],
+      "intrinsics_verified": true,
+      "channel_mapping_verified_from_driver": true,
+      "model_confirmed_for_current_project": true,
+      "distortion_coefficient_order": [
+        "k1",
+        "k2",
+        "k3",
+        "k4"
+      ],
+      "intrinsics_source": "/home/k/Inspection vehicle/Hasco/calibration_data/rig_C_01/config/sensor_parameter_readback.json",
+      "legacy_camera_id": 3
+    }
+  },
+  "camera_numbering_schema": "hasco_raw41_camera_lidar_numbering_v1"
+}

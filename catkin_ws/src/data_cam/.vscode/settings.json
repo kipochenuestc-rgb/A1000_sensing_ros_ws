@@ -1,0 +1,20 @@
+{
+  "files.associations": {
+    "chrono": "cpp",
+    "thread": "cpp",
+    "mutex": "cpp",
+    "functional": "cpp",
+    "string": "cpp",
+    "xstring": "cpp",
+    "xiosbase": "cpp",
+    "xlocale": "cpp",
+    "istream": "cpp",
+    "memory": "cpp",
+    "tuple": "cpp",
+    "type_traits": "cpp",
+    "utility": "cpp",
+    "xlocnum": "cpp",
+    "xmemory": "cpp",
+    "system_error": "cpp"
+  }
+}

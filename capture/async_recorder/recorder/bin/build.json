@@ -1,0 +1,23 @@
+{
+  "implementation": "native_grouped_pair_v1",
+  "architecture": "aarch64",
+  "binary_sha256": "89e92601e8cae6e6980bacda6f6583503e821dcf2c55adeb0cb46e5db5ac8b44",
+  "source_sha256": "f1d798cf4344d80d1eb80be87adb9e7b96843f9eea71d5d08f940cdd224221e4",
+  "source_manifest": {
+    "vendor_bridge/async_recorder.cpp": "f1d798cf4344d80d1eb80be87adb9e7b96843f9eea71d5d08f940cdd224221e4",
+    "vendor_bridge/frame_groups.hpp": "d57123c3a7ecc1a07a6a2c5868ac3467232757bb76bc9c7d27081da90eecb599",
+    "vendor_bridge/async_mcap_file.hpp": "7b05aa26c2eb62bcaeaf484f236f45946b447adf6934b6a159e8bd2479e5fa91",
+    "vendor_bridge/async_mcap_storage.hpp": "3b67c6ea3b117458a4ab760dc07f18f88c6514ed67806925f13ed74a127ad078",
+    "recorder/CMakeLists.txt": "f15b10a2a2e72b956d729465fc390ed174b484555a15948ec4e5d610c59b72ab",
+    "scripts/build_async_recorder.py": "ab5f11a071ddee3a8abecab95f59de55801bc7d7043eab20b6a1e84f819dc95e"
+  },
+  "mcap_upstream_tag": "0.15.12",
+  "mcap_upstream_manifest_sha256": "e404b3f6638689354a8fb5d9f95f563fdfc098e06bfa6183d6e2f77413417e91",
+  "compression_workers": 6,
+  "zstd_level": 1,
+  "compression_library": "isolated_zstd_1.5.7",
+  "compression_manifests": {
+    "mcap_upstream": "6adc8da753d440a0dff35bc0ccb5331bc04d97b268f78d0889205efe77608df5",
+    "zstd_upstream": "b1c664a3a6dbe02591ec21a4e5c4bd3cbdb081a0f8587c0eb841e9725d1f1b65"
+  }
+}

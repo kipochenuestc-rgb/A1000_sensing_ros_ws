@@ -1,0 +1,7 @@
+chunkSize: 16777216
+compression: Zstd
+compressionLevel: Fast
+noChunkCRC: true
+noChunking: false
+noMessageIndex: false
+noSummary: false

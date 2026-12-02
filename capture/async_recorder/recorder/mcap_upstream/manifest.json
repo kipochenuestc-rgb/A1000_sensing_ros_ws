@@ -1,0 +1,49 @@
+{
+  "repository": "https://github.com/foxglove/mcap",
+  "tag": "releases/cpp/v0.8.0",
+  "license": "MIT",
+  "files": {
+    "errors.hpp": {
+      "sha256": "838873eedc06e049926a8db883e014df5e5631296115dbeda1598f0a8cb77ed0"
+    },
+    "LICENSE": {
+      "sha256": "da11235665c17d4c1634072dae92b8ba1b38d6fdde2ccf19a6bbede33253f58d"
+    },
+    "mcap.hpp": {
+      "sha256": "996cd1457e8ca5fbfcb0a178f765e1ec1f1a8c389a56aa7f0f2d4bc9fc806cc7"
+    },
+    "crc32.hpp": {
+      "sha256": "a3b7b6d28559adf8e18ca71012563faf58375137f51fd6937bf5197cdd8fb813"
+    },
+    "writer.inl": {
+      "sha256": "00e92cc28a58e383b031154401da7f9480e1ee21ac97bee80ed317509f10d039"
+    },
+    "visibility.hpp": {
+      "sha256": "312e93caeee7e5804282eff2072e1a5d61a04c91dbeff1b4abba86cef7620289"
+    },
+    "read_job_queue.hpp": {
+      "sha256": "86be5409678376b847a4597a5b41511e96c0e06d7147c13670a72609dbe49048"
+    },
+    "writer.hpp": {
+      "sha256": "8fe4af7d6a7d6b26ddd89ade4f227cb63f3c8e6133ba9d0d88c1a161b57c0785"
+    },
+    "reader.inl": {
+      "sha256": "b06afef977badbcbd3ef45a6d7a6d24c67510b0466346239dc61fc0a925a3044"
+    },
+    "reader.hpp": {
+      "sha256": "2207f4e3623cb8ef867a857f34672c09599828052409e48bdf382ab69d5900ad"
+    },
+    "types.hpp": {
+      "sha256": "1375d2409320115e027e78f0d242a110ef563a7ac13a361546ffeab56543c7ef"
+    },
+    "internal.hpp": {
+      "sha256": "6d116d9135cada18d7bb2823b38b1826df228ee010ebd3ba8a34cb2af166f10a"
+    },
+    "intervaltree.hpp": {
+      "sha256": "43c878667ffde376a7ed33a7011f4cd8bde167b7cf8bce58905989ca61093164"
+    },
+    "types.inl": {
+      "sha256": "f32cb6ac7bf67b493caf15f903b30832c9ae1bd8257ebc5011fadf4c349c7357"
+    }
+  }
+}
