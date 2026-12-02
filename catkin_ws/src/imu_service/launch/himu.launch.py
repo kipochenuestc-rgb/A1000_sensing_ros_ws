@@ -3,23 +3,12 @@ import os.path
 from ament_index_python.packages import get_package_share_directory
 
 from launch import LaunchDescription
-from launch.actions import DeclareLaunchArgument, OpaqueFunction
+from launch.actions import DeclareLaunchArgument
 from launch.substitutions import LaunchConfiguration
 from launch.conditions import IfCondition
 
 from launch_ros.actions import Node, SetUseSimTime
 from launch_ros.parameter_descriptions import ParameterValue
-
-
-def node_parameters(path, node_name):
-    """Load legacy root-scoped YAML without depending on the runtime namespace."""
-    import yaml
-    with open(path) as stream:
-        data = yaml.safe_load(stream) or {}
-    for selector in ('/' + node_name, '/sensing/' + node_name, '/**'):
-        if selector in data:
-            return data[selector]['ros__parameters']
-    raise ValueError('No matching parameter selector for ' + node_name + ' in ' + str(path))
 
 
 def generate_launch_description():
@@ -59,19 +48,18 @@ def generate_launch_description():
         description='Vendor receiver time-setting timeout; use 0 to disable for external capture'
     )
 
-    def start_himu(context):
-        return [Node(
-            package='himu_service',
-            name='himu_service',
-            executable='himu_service',
-            parameters=[node_parameters(config_path.perform(context), 'himu_service'),
-                        {'use_sim_time': use_sim_time,
-                         'external_ntrip': ParameterValue(LaunchConfiguration('external_ntrip'), value_type=bool),
-                         'tell_time_timeout': ParameterValue(LaunchConfiguration('tell_time_timeout'), value_type=int)},
-                        node_parameters(imu_config_path.perform(context), 'himu_service')],
-            # prefix=['xterm -e gdb -ex run --args'],
-            output='screen'
-            )]
+    himu_service = Node(
+        package='himu_service',
+        name='himu_service',
+        executable='himu_service',
+        parameters=[config_path,
+                    {'use_sim_time': use_sim_time,
+                     'external_ntrip': ParameterValue(LaunchConfiguration('external_ntrip'), value_type=bool),
+                     'tell_time_timeout': ParameterValue(LaunchConfiguration('tell_time_timeout'), value_type=int)},
+                    imu_config_path],
+        # prefix=['xterm -e gdb -ex run --args'],
+        output='screen'
+    )
 
     rviz_node = Node(
         package='rviz2',
@@ -88,7 +76,7 @@ def generate_launch_description():
 
     ld.add_action(declare_external_ntrip_cmd)
     ld.add_action(declare_tell_time_timeout_cmd)
-    ld.add_action(OpaqueFunction(function=start_himu))
+    ld.add_action(himu_service)
     # ld.add_action(rviz_node)
 
     return ld

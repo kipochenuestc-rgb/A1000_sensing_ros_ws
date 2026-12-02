@@ -9,7 +9,6 @@ import sys
 import time
 import uuid
 from pathlib import Path
-from topic_names import SENSING_NAMESPACE, topic as sensor_topic
 from recording import (
     ROOT, HERE, RUNTIME, SENSORS, RECORDER, TOPICS, REQUIRED_TOPICS,
     config, storage, write_json, recorder_binary, record_run,
@@ -59,7 +58,7 @@ def probe(seconds):
     from rclpy.qos import QoSProfile, ReliabilityPolicy, DurabilityPolicy
     from rosidl_runtime_py.utilities import get_message
     rclpy.init()
-    node = rclpy.create_node('hasco_native_capture_check', namespace=SENSING_NAMESPACE)
+    node = rclpy.create_node('hasco_native_capture_check')
     counts = {t: 0 for t in TOPICS}
     latest = {}
     errors = {}
@@ -67,17 +66,17 @@ def probe(seconds):
 
     def callback(topic, msg):
         counts[topic] += 1
-        if topic == sensor_topic('/point_cloud_hasco_4lidars'):
+        if topic == '/point_cloud_hasco_4lidars':
             latest[topic] = {'frame_id': msg.header.frame_id, 'points': msg.width * msg.height, 'bytes': len(msg.data)}
             if len(msg.data) != msg.row_step * msg.height:
                 errors[topic] = 'data 长度与 row_step*height 不匹配'
-        elif topic == sensor_topic('/Data_Cam_Global'):
+        elif topic == '/Data_Cam_Global':
             latest[topic] = {'encoding': msg.encoding, 'width': msg.width, 'height': msg.height, 'bytes': len(msg.data)}
-        elif topic == sensor_topic('/odom'):
+        elif topic == '/odom':
             latest[topic] = {'parent': msg.header.frame_id, 'child': msg.child_frame_id}
-        elif topic == sensor_topic('/Data_IMU'):
+        elif topic == '/Data_IMU':
             latest[topic] = {'frame_id': msg.header.frame_id, 'header_unix_s': msg.header.stamp.sec + msg.header.stamp.nanosec / 1000000000.0}
-        elif topic == sensor_topic('/gnss/fix_fixed'):
+        elif topic == '/gnss/fix_fixed':
             latest[topic] = {'latitude': msg.latitude, 'longitude': msg.longitude}
         else:
             latest[topic] = {'transforms': len(msg.transforms)}
@@ -150,15 +149,13 @@ def main():
         print('相机与拼接点云按 ' + str(cfg.get('frame_group_hz', 6.5)) + ' Hz 配对保存；其他话题原频率，固定解未产生时仍会录制其余话题。')
         return
     if args.action in ('record-stop', 'stop'):
-        was_recording = active(RECORDER)
-        if was_recording:
+        if active(RECORDER):
             run(['systemctl', 'stop', RECORDER])
-        if args.action == 'stop':
-            was_sensing = active(SENSORS)
-            if was_sensing:
-                run(['systemctl', 'stop', SENSORS])
-            print('已停止传感器服务。' if was_sensing else '传感器服务当前未运行。')
-        print('已停止本次录包；用 record-status 查看结果。' if was_recording else '当前没有运行中的录包。')
+        if args.action == 'stop' and active(SENSORS):
+            run(['systemctl', 'stop', SENSORS])
+        if (RUNTIME / 'latest_session.txt').exists():
+            print((latest_session() / 'status.json').read_text())
+        print('本入口已停止指定服务；未停止底盘。')
         return
     if args.action == 'record-status':
         print((latest_session() / 'status.json').read_text())

@@ -1,15 +1,11 @@
 #!/usr/bin/env python3
 """检查或停止域控本目录的 NTRIP 客户端；不读取或打印私有配置。"""
 
-import sys
-from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "capture/src"))
-from topic_names import SENSING_NAMESPACE, topic as sensor_topic
-
 import argparse
 import json
 import math
 import os
+from pathlib import Path
 import signal
 import time
 
@@ -78,7 +74,7 @@ def collect(root, seconds):
     from std_msgs.msg import String
     from ros2_ntrip_client import parse_gga
     rclpy.init()
-    node=rclpy.create_node('hasco_board_ntrip_probe_'+str(os.getpid()), namespace=SENSING_NAMESPACE)
+    node=rclpy.create_node('hasco_board_ntrip_probe_'+str(os.getpid()))
     counts={key:0 for key in ('gga','client','receiver','gps')}
     latest={}
     samples={'client':[],'receiver':[]}
@@ -106,10 +102,10 @@ def collect(root, seconds):
 
     subscriptions=[]
     for key,topic,message,qos in (
-        ('gga',sensor_topic('/gnss/nmea_gga'),String,qos_profile_sensor_data),
-        ('client',sensor_topic('/gnss/ntrip/status'),String,10),
-        ('receiver',sensor_topic('/gnss/receiver/rtcm_status'),String,10),
-        ('gps',sensor_topic('/Data_GPS'),NavSatFix,qos_profile_sensor_data)):
+        ('gga','/gnss/nmea_gga',String,qos_profile_sensor_data),
+        ('client','/gnss/ntrip/status',String,10),
+        ('receiver','/gnss/receiver/rtcm_status',String,10),
+        ('gps','/Data_GPS',NavSatFix,qos_profile_sensor_data)):
         subscriptions.append(node.create_subscription(message,topic,lambda m,k=key:receive(k,m),qos))
     deadline=time.monotonic()+seconds
     try:
@@ -117,8 +113,8 @@ def collect(root, seconds):
             rclpy.spin_once(node,timeout_sec=min(.2,max(0,deadline-time.monotonic())))
         publishers={topic:[{'node':p.node_name,'namespace':p.node_namespace}
                            for p in node.get_publishers_info_by_topic(topic)]
-                    for topic in (sensor_topic('/gnss/nmea_gga'),sensor_topic('/gnss/rtcm'),sensor_topic('/gnss/ntrip/status'),
-                                  sensor_topic('/gnss/receiver/rtcm_status'))}
+                    for topic in ('/gnss/nmea_gga','/gnss/rtcm','/gnss/ntrip/status',
+                                  '/gnss/receiver/rtcm_status')}
     finally:
         node.destroy_node()
         if rclpy.ok(): rclpy.shutdown()
@@ -139,7 +135,7 @@ def collect(root, seconds):
                             'network_frames_increased':(deltas['network_frames'] or 0)>0,
                             'serial_frames_increased':(deltas['serial_frames'] or 0)>0,
                             'serial_errors_unchanged':deltas['serial_errors']==0,
-                            'single_rtcm_publisher':len(publishers[sensor_topic('/gnss/rtcm')])==1,
+                            'single_rtcm_publisher':len(publishers['/gnss/rtcm'])==1,
                             'gga_valid':latest.get('gga',{}).get('valid',False)},
             'publishers':publishers,
             'notice':'只订阅现有话题；计数为本次采样窗口变化，不代表固定解或绝对精度。'}
